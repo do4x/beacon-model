@@ -38,6 +38,7 @@ class AlertTests(unittest.TestCase):
         legacy = team_plan_payload(payload)
         self.assertEqual(legacy["hotspot_id"], event.event_id)
         self.assertIs(legacy["simulated"], True)
+        self.assertTrue(legacy["motiv"].startswith("[SIMULATED]"))
 
     def test_short_crossing_and_missing_samples_reset_hold(self) -> None:
         engine = AlertEngine(AlertRule())

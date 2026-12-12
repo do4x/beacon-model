@@ -119,7 +119,7 @@ async def verify_replay(
         actual_port = server.sockets[0].getsockname()[1]
         uri = f"ws://127.0.0.1:{actual_port}"
         print(f"WebSocket: {uri}/ (English) | {uri}/plan (team contract)", flush=True)
-        async with connect(f"{uri}/") as client:
+        async with connect(f"{uri}/", proxy=None) as client:
             async with asyncio.TaskGroup() as tasks:
                 tasks.create_task(replay(sequence, counter, grid, first_cells, publisher, map_interval, replay_seconds))
                 first_map = json.loads(await asyncio.wait_for(client.recv(), timeout=10))

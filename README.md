@@ -1,6 +1,6 @@
 # Beacon crowd engine
 
-Beacon replays public CroHD video, counts heads with the official ZIP Nano checkpoint, and projects the estimated counts onto a ground grid. It publishes the grid on a local WebSocket. A separate, clearly labeled simulation exercises the live alert path and measures delivery to a subscribed client.
+Beacon replays public CroHD video, counts heads with the official ZIP Nano checkpoint, and projects the estimated counts onto a ground grid. It publishes the grid on a local WebSocket. A separate, clearly labeled simulation exercises the alert state machine and measures delivery to a subscribed client.
 
 ## Run the demo
 
@@ -14,6 +14,14 @@ The first run installs the locked Python 3.11 dependencies and downloads about 1
 
 The default 12-second replay targets two analyzed frames per second, publishes a map immediately and every 10 seconds, and runs an independently timed alert. After streaming, it evaluates 67 fixed frames spanning the whole clip. Use `./demo.sh --replay-seconds 132.6 --map-interval 60` for full-length replay with one-minute map updates. The alert follows the same fast path with either map cadence.
 
+## Webcam count mode
+
+```bash
+./demo.sh --webcam --camera 0
+```
+
+Allow camera access for your terminal when prompted. The command prints a local headcount estimate about once per second and stops on Ctrl-C. Set `--seconds 10` for a short rehearsal. Frames are processed in memory. Capture pacing and model inference were checked with a replay, and the physical webcam still needs a pitch-room check.
+
 ## Measured result
 
 | Check | Result on Apple MPS |
@@ -26,7 +34,7 @@ These are observations from a local run. The data source is the official unannot
 
 The demo grid assumes a 40 m × 25 m rectangle and 5 m cells. It preserves fractional ZIP count mass in the full-frame region, then divides cell counts by cell area. Geometry and alert observations are labeled simulated in the output. The count error comes from real video and labels. Actual festival density and alert thresholds require surveyed geometry and validation with festival footage.
 
-For alert timing, the demo injects a simulated 4.5 people/m² observation upstream of the alert state machine. Observations must stay at or above 4 people/m² for five seconds. The machine clears at or below 3.5 people/m² and resets an unfinished crossing on a stale gap. The timer starts at injection and ends when the WebSocket client receives the activation. The command fails if receipt exceeds ten seconds. These thresholds are demo inputs.
+CroHD observations feed the heatmap. The alert exercise injects a simulated 4.5 people/m² observation upstream of the alert state machine. Observations must stay at or above 4 people/m² for five seconds. The machine clears at or below 3.5 people/m² and resets an unfinished crossing on a stale gap. The timer starts at injection and ends when the WebSocket client receives the activation. The command fails if receipt exceeds ten seconds. These thresholds are demo inputs.
 
 ## Integration
 

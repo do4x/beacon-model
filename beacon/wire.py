@@ -58,7 +58,7 @@ def build_heatmap(
 def build_alert(event: AlertEvent) -> dict:
     observation = event.observation
     reason = (
-        f"Density {observation.density_per_m2:.2f} people/m² reached "
+        f"Density fell to {observation.density_per_m2:.2f} people/m², at or below "
         f"the {event.threshold_per_m2:.2f} people/m² clearing threshold"
     )
     if event.state == "active":
@@ -67,6 +67,8 @@ def build_alert(event: AlertEvent) -> dict:
             f"Density stayed at or above {event.threshold_per_m2:.2f} people/m² "
             f"for {duration:.2f} s"
         )
+    if observation.simulated:
+        reason = f"[SIMULATED] {reason}"
     return {
         "type": "crowd_alert",
         "event_id": event.event_id,
