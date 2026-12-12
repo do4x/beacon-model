@@ -1,8 +1,0 @@
-{
-  "type": "medical",
-  "description": "Persoană leșinată lângă scenă, are nevoie de ajutor medical.",
-  "x": 1840,
-  "y": 960,
-  "severity": 3,
-  "staff_required": 2
-}
