@@ -41,7 +41,11 @@ def _axis_edges(length: float, cell_size: float) -> np.ndarray:
 
 
 def _map_coordinates(homography: np.ndarray, pixels: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
-    homogeneous = pixels @ homography[:, :2].T + homography[:, 2]
+    # Evaluate this tiny product directly. Apple Silicon matmul can report
+    # spurious floating-point warnings after PyTorch inference.
+    x = pixels[:, :1]
+    y = pixels[:, 1:]
+    homogeneous = x * homography[:, 0] + y * homography[:, 1] + homography[:, 2]
     scale = homogeneous[:, 2]
     ground = np.full((len(pixels), 2), np.nan)
     np.divide(homogeneous[:, :2], scale[:, None], out=ground, where=scale[:, None] != 0)
