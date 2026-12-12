@@ -88,6 +88,7 @@ def main():
     truth = np.stack(list(reference.values()))
     print(f'{len(reference)} fully labeled instants; mean area count {truth.sum(axis=1).mean():.3f}')
     print('Camera and method | mean count | count MAE | quadrant MAE | uniform MAE')
+    views = []
     for camera in (0, 1):
         head = homography(camera, 'Head')
         floor = homography(camera, 'Ground')
@@ -108,6 +109,14 @@ def main():
             video.release()
         for name, maps in predictions.items():
             score(f'C{camera} {name}', maps, truth)
+        views.append(predictions)
+
+    # These are benchmark-only controls for overlapping views of the same floor.
+    # The per-camera rows above also give the result of removing the other view.
+    for name in ('ZIP head', 'SSDLite feet'):
+        paired = np.array([view[name] for view in views])
+        score(f'Mean {name}', paired.mean(axis=0), truth)
+        score(f'Sum {name}', paired.sum(axis=0), truth)
 
 
 if __name__ == '__main__':
