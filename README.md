@@ -22,15 +22,27 @@ The default 12-second replay targets two analyzed frames per second, publishes a
 
 Allow camera access for your terminal when prompted. The command prints a local headcount estimate about once per second and stops on Ctrl-C. Set `--seconds 10` for a short rehearsal. Frames are processed in memory. Capture pacing and model inference were checked with a replay, and the physical webcam still needs a pitch-room check.
 
+## Optional zone forecasts
+
+```bash
+./demo.sh --forecast --history-csv history.csv --future-csv schedule.csv
+```
+
+This command returns per-zone P10/P50/P90 at +10, +20, and +30 minutes using the pinned [Chronos-2 checkpoint](https://huggingface.co/amazon/chronos-2/tree/95a9710e2596287d08352589f42634fa5abdf0a7). The forecast extra and approximately 478 MB checkpoint are separate from the core demo. The model was exercised with labeled synthetic histories. CroHD does not provide festival-scale minute histories, so the WebSocket replay keeps forecasts unavailable.
+
+History CSV columns are `zone_id,timestamp,density_per_m2`. Supply at least 30 consecutive one-minute observations for each zone through the issue minute. The default issue minute is the latest timestamp. Set `--as-of` to choose it explicitly. Use offset-qualified observation and forecast-target timestamps on minute boundaries.
+
+The optional schedule CSV uses `zone_id,timestamp,known_at` and one or both of `minutes_to_next_set,artist_popularity`. A covariate is used when it is present in the zone's history and for every minute through +30, with `known_at` no later than the issue time. Otherwise the forecast uses the available complete covariates or density history alone. Pass `--simulated-input` for synthetic CSV files so the output carries `input_source: "simulated"`.
+
 ## Measured result
 
-| Check | Result on Apple MPS |
-| --- | ---: |
-| CroHD HT21-02 count MAE | 11.85 people/frame |
-| CroHD HT21-02 count MAPE | 5.98% |
-| Simulated threshold crossing to WebSocket receipt | 5.019 s |
+| Check on Apple MPS | Default 67-frame sample | All 3,315 frames |
+| --- | ---: | ---: |
+| CroHD HT21-02 count MAE | 11.85 people/frame | 10.88 people/frame |
+| CroHD HT21-02 count MAPE | 5.98% | 5.49% |
+| Simulated threshold crossing to WebSocket receipt | 5.019 s | 5.017 s |
 
-These are observations from a local run. The data source is the official unannotated 960 × 540 HT21-02 replay at 25 FPS, aligned by one-based frame ID to public **training-split** head labels. The sample starts at frame 1 with stride 50 and ends at 3301. The reference counts include nonzero-mark class-1 annotations, including zero-visibility annotations. Other classes include some actual people, which the counter can still count. MAE averages absolute per-frame count errors. MAPE averages absolute per-frame percentage errors over frames with positive ground truth. The sample had zero exclusions. [CroHD archive and license](https://motchallenge.net/data/Head_Tracking_21/) · [CroHD paper](https://openaccess.thecvf.com/content/CVPR2021/papers/Sundararaman_Tracking_Pedestrian_Heads_in_Dense_Crowd_CVPR_2021_paper.pdf)
+These are observations from local runs. The data source is the official unannotated 960 × 540 HT21-02 replay at 25 FPS, aligned by one-based frame ID to public **training-split** head labels. The sample starts at frame 1 with stride 50 and ends at 3301. The reference counts include nonzero-mark class-1 annotations, including zero-visibility annotations. Other classes include some actual people, which the counter can still count. MAE averages absolute per-frame count errors. MAPE averages absolute per-frame percentage errors over frames with positive ground truth. Both runs had zero exclusions. [CroHD archive and license](https://motchallenge.net/data/Head_Tracking_21/) · [CroHD paper](https://openaccess.thecvf.com/content/CVPR2021/papers/Sundararaman_Tracking_Pedestrian_Heads_in_Dense_Crowd_CVPR_2021_paper.pdf)
 
 The demo grid assumes a 40 m × 25 m rectangle and 5 m cells. It preserves fractional ZIP count mass in the full-frame region, then divides cell counts by cell area. Geometry and alert observations are labeled simulated in the output. The count error comes from real video and labels. Actual festival density and alert thresholds require surveyed geometry and validation with festival footage.
 
