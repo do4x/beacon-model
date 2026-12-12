@@ -8,7 +8,7 @@ Cum se alege modelul, pentru fiecare moment cerut:
   +30..+90 min  modelul plan, corectat cu diferenta vazuta la +30, care se stinge treptat
   pana la 14 zile  modelul plan (program, artisti, bilete)
 """
-# NU are nevoie de randuri_referinta.jsonl (fisierul mare de antrenare). Ajung fisierele mici:
+# NU are nevoie de istoricul de antrenare. Ajung fisierele mici:
 # predictie/modele/, heatmaps/*.json, locatii/locatii.json, snapshot-heatmap.json, timetable + artisti.
 
 from __future__ import annotations
@@ -25,6 +25,7 @@ from pathlib import Path
 import lightgbm as lgb
 import numpy as np
 import pandas as pd
+from scipy.optimize import nnls
 
 from antreneaza import COL_STARE, ORIZONTURI
 from comun import (AICI, DIR_MODELE, RADACINA, SCENE, DateInvalide, Noapte, bilete_cunoscute, incarca_nopti,
@@ -35,7 +36,6 @@ MAX_ZILE = 14
 LIVE_MAX_VECHIME_MIN = 10     # un snapshot mai vechi nu mai e "acum"
 TOLERANTA_TREND_MIN = 3
 STINGERE_PANA_LA_MIN = 90
-MINUT_MAX = 530               # ultima ora din datele de antrenare: 02:50
 GEOMETRIE = ("camp_vizual_detinut", "camp_vizual_detinut_complet")
 
 
@@ -48,7 +48,6 @@ class Predictor:
         self.meta = citeste_json(modele / "meta.json")
         self.modele = {f"{t}_{k}": lgb.Booster(model_str=(modele / f"{t}_{k}.txt").read_text(encoding="utf-8"))
                        for t in ("plan", "live") for k in ("mediu", "jos", "sus")}
-        self.camere_referinta = pd.DataFrame(self.meta["camere_referinta"])
         self.locatii = citeste_json(locatii)
         self.harta = Harta(citeste_json(sablon), self.locatii)
         self.nopti = incarca_nopti(program, artisti)
@@ -88,9 +87,8 @@ class Predictor:
     def noaptea(self, ts: datetime) -> Noapte | None:
         return next((n for n in self.nopti if n.deschidere <= ts <= n.inchidere), None)
 
-    @staticmethod
-    def _minut(n: Noapte, ts: datetime) -> float:
-        return min(max((ts - n.zero).total_seconds() / 60, 0), MINUT_MAX)
+    def _minut(self, n: Noapte, ts: datetime) -> float:
+        return min(max((ts - n.zero).total_seconds() / 60, self.meta["minut_min"]), self.meta["minut_max"])
 
     @staticmethod
     def _program(n: Noapte, ts: datetime, scene: pd.Series, prefix: str = "") -> pd.DataFrame:
@@ -106,14 +104,9 @@ class Predictor:
 
     def _plan(self, n: Noapte, ts: datetime, acum: datetime) -> np.ndarray:
         zile, bilete = bilete_cunoscute(n, acum)
-        ref = self.camere_referinta
-        camere = pd.concat([self.harta.trasaturi, ref[self.harta.trasaturi.columns]], ignore_index=True)
-        X = pd.concat([camere, self._program(n, ts, camere.scena_apropiata)], axis=1)
+        X = pd.concat([self.harta.trasaturi, self._program(n, ts, self.harta.trasaturi.scena_apropiata)], axis=1)
         X = X.assign(**trasaturi_noapte(n), minut_din_seara=self._minut(n, ts), zile_inainte=zile)
-        r = self._ruleaza("plan", X, bilete / 1e4, 0)
-        # CATI oameni: din planul de camere pe care s-a antrenat modelul. UNDE: din planul afisat.
-        aici, acolo = r[:, :len(self.harta.trasaturi)], r[:, len(self.harta.trasaturi):]
-        return aici * (acolo[0] @ ref.suprafata_m2.to_numpy()) / max(aici[0] @ self.harta.arie_camera, 1e-9)
+        return self._ruleaza("plan", X, bilete / 1e4, 0)
 
     def _live(self, n: Noapte, t0: datetime, acum: datetime, h: int) -> np.ndarray:
         """Predictie la t0 + h. Camerele fara date raman NaN."""
@@ -159,9 +152,10 @@ class Predictor:
 
     def _celule(self, camere: np.ndarray, t0: datetime | None) -> np.ndarray:
         """Imparte media fiecarei camere pe celulele ei, dupa tiparul live sau al scenelor de referinta."""
-        w = np.exp(-((self.ref_camere - camere) / 0.7) ** 2) + 1e-6          # scene x camere
-        tipar = (w.T @ self.ref_celule) / np.maximum((w * self.ref_camere).sum(0), 1e-9)[:, None]
-        tipar /= np.maximum((self.harta.arie * tipar).sum(1) / self.harta.arie_camera, 1e-9)[:, None]
+        # ce amestec de scene seamana cel mai bine cu densitatile prezise
+        w, _ = nnls(self.ref_camere.T, camere)
+        tipar = np.tile(w @ self.ref_celule + 1e-6, (len(camere), 1))
+        tipar /= ((self.harta.arie * tipar).sum(1) / self.harta.arie_camera)[:, None]
         maxim = self.ref_celule.max()
         if t0:
             s = self.live[t0]
@@ -228,8 +222,8 @@ class Predictor:
                 "interval_persoane": [round(float(jos[i] * arie[i])), round(float(sus[i] * arie[i]))]})
         zile, bilete = bilete_cunoscute(n, acum)
         return {
-            "ts": ts.isoformat(timespec="minutes"), "numarare_unica": True, "simulat": True,
-            "nota": "PREDICTIE LightGBM, nu masuratoare. Modelul e antrenat pe randuri_referinta.jsonl (date de test).",
+            "ts": ts.isoformat(timespec="minutes"), "numarare_unica": True, "simulat": self.meta["date_simulate"],
+            "nota": "PREDICTIE LightGBM, nu masuratoare." + (" Modelul e antrenat pe nopti simulate." if self.meta["date_simulate"] else ""),
             **{k: s[k] for k in ("numar_camere", "suprafata_acoperita_m2", "suprafata_festival_m2", "suprafata_libera_m2")},
             "total_persoane_camere": sum(c["persoane"] for c in out_camere),
             "checkin_total_zi": live["checkin"] if live else None,

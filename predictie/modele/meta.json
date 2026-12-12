@@ -1,5 +1,6 @@
 {
-  "antrenat_la": "2026-12-12T18:39:44",
+  "antrenat_la": "2026-12-12T19:16:59",
+  "date_simulate": true,
   "nopti": [
     "n_01",
     "n_02",
@@ -10,9 +11,61 @@
     "n_07",
     "n_08",
     "n_09",
-    "n_10"
+    "n_10",
+    "n_11",
+    "n_12",
+    "n_13",
+    "n_14",
+    "n_15",
+    "n_16",
+    "n_17",
+    "n_18",
+    "n_19",
+    "n_20",
+    "n_21",
+    "n_22",
+    "n_23",
+    "n_24",
+    "n_25",
+    "n_26",
+    "n_27",
+    "n_28",
+    "n_29",
+    "n_30",
+    "n_31",
+    "n_32",
+    "n_33",
+    "n_34",
+    "n_35",
+    "n_36",
+    "n_37",
+    "n_38",
+    "n_39",
+    "n_40",
+    "n_41",
+    "n_42",
+    "n_43",
+    "n_44",
+    "n_45",
+    "n_46",
+    "n_47",
+    "n_48",
+    "n_49",
+    "n_50",
+    "n_51",
+    "n_52",
+    "n_53",
+    "n_54",
+    "n_55",
+    "n_56",
+    "n_57",
+    "n_58",
+    "n_59",
+    "n_60"
   ],
-  "randuri": 259200,
+  "snapshoturi": 3696,
+  "minut_min": -90.0,
+  "minut_max": 540.0,
   "coloane": {
     "plan": [
       "tip_zona",
@@ -20,6 +73,8 @@
       "dist_main_stage_m",
       "dist_arena_m",
       "dist_scena_promenada_m",
+      "x_m",
+      "y_m",
       "concert_in_desfasurare",
       "minute_pana_la_concert",
       "popularitate_concert",
@@ -28,6 +83,14 @@
       "minute_pana_la_headliner",
       "minute_de_la_final_headliner",
       "concerte_simultane",
+      "pop_acum_main_stage",
+      "pop_acum_arena",
+      "pop_acum_scena_promenada",
+      "minute_de_la_un_final",
+      "minute_pana_la_ultimul_final",
+      "minute_de_la_deschidere",
+      "minute_pana_la_inchidere",
+      "minute_pana_la_artificii",
       "minut_din_seara",
       "popularitate_headliner",
       "scena_headliner",
@@ -51,6 +114,8 @@
       "dist_main_stage_m",
       "dist_arena_m",
       "dist_scena_promenada_m",
+      "x_m",
+      "y_m",
       "concert_in_desfasurare",
       "minute_pana_la_concert",
       "popularitate_concert",
@@ -59,6 +124,14 @@
       "minute_pana_la_headliner",
       "minute_de_la_final_headliner",
       "concerte_simultane",
+      "pop_acum_main_stage",
+      "pop_acum_arena",
+      "pop_acum_scena_promenada",
+      "minute_de_la_un_final",
+      "minute_pana_la_ultimul_final",
+      "minute_de_la_deschidere",
+      "minute_pana_la_inchidere",
+      "minute_pana_la_artificii",
       "minut_din_seara",
       "acum_concert_in_desfasurare",
       "acum_minute_pana_la_concert",
@@ -67,1162 +140,95 @@
       "acum_popularitate_concert_terminat",
       "acum_minute_pana_la_headliner",
       "acum_minute_de_la_final_headliner",
-      "acum_concerte_simultane"
+      "acum_concerte_simultane",
+      "acum_pop_acum_main_stage",
+      "acum_pop_acum_arena",
+      "acum_pop_acum_scena_promenada",
+      "acum_minute_de_la_un_final",
+      "acum_minute_pana_la_ultimul_final",
+      "acum_minute_de_la_deschidere",
+      "acum_minute_pana_la_inchidere",
+      "acum_minute_pana_la_artificii"
     ]
   },
   "largire_interval": {
-    "plan": 1.6,
-    "live": 1.4
+    "plan": 1.4,
+    "live": 1.2
   },
   "evaluare_nopti_nevazute": {
     "plan": {
       "1 zile inainte": {
-        "eroare_medie": 0.0743,
-        "eroare_varianta_simpla": 0.1727,
-        "eroare_unde_e_peste_2": 0.729,
-        "varianta_simpla_unde_e_peste_2": 1.805,
-        "peste_3_5_total": 7,
-        "peste_3_5_prinse": 3,
-        "alarme_false_3_5": 14
+        "eroare_medie": 0.0534,
+        "eroare_varianta_simpla": 0.163,
+        "eroare_unde_e_peste_2": 0.4034,
+        "varianta_simpla_unde_e_peste_2": 0.6378,
+        "peste_3_5_total": 140,
+        "peste_3_5_prinse": 64,
+        "peste_3_5_prinse_varianta_simpla": 59,
+        "alarme_false_3_5": 34
       },
       "7 zile inainte": {
-        "eroare_medie": 0.074,
-        "eroare_varianta_simpla": 0.1727,
-        "eroare_unde_e_peste_2": 0.722,
-        "varianta_simpla_unde_e_peste_2": 1.805,
-        "peste_3_5_total": 7,
-        "peste_3_5_prinse": 4,
-        "alarme_false_3_5": 12
+        "eroare_medie": 0.0586,
+        "eroare_varianta_simpla": 0.1041,
+        "eroare_unde_e_peste_2": 0.3996,
+        "varianta_simpla_unde_e_peste_2": 0.5813,
+        "peste_3_5_total": 148,
+        "peste_3_5_prinse": 90,
+        "peste_3_5_prinse_varianta_simpla": 24,
+        "alarme_false_3_5": 62
       },
       "14 zile inainte": {
-        "eroare_medie": 0.0752,
-        "eroare_varianta_simpla": 0.1727,
-        "eroare_unde_e_peste_2": 0.719,
-        "varianta_simpla_unde_e_peste_2": 1.805,
-        "peste_3_5_total": 7,
-        "peste_3_5_prinse": 4,
-        "alarme_false_3_5": 13
+        "eroare_medie": 0.0657,
+        "eroare_varianta_simpla": 0.0937,
+        "eroare_unde_e_peste_2": 0.4364,
+        "varianta_simpla_unde_e_peste_2": 0.6164,
+        "peste_3_5_total": 135,
+        "peste_3_5_prinse": 90,
+        "peste_3_5_prinse_varianta_simpla": 23,
+        "alarme_false_3_5": 85
       },
       "30 zile inainte": {
-        "eroare_medie": 0.0779,
-        "eroare_varianta_simpla": 0.1727,
-        "eroare_unde_e_peste_2": 0.729,
-        "varianta_simpla_unde_e_peste_2": 1.805,
-        "peste_3_5_total": 7,
-        "peste_3_5_prinse": 4,
-        "alarme_false_3_5": 11
+        "eroare_medie": 0.0821,
+        "eroare_varianta_simpla": 0.0975,
+        "eroare_unde_e_peste_2": 0.5212,
+        "varianta_simpla_unde_e_peste_2": 0.6329,
+        "peste_3_5_total": 124,
+        "peste_3_5_prinse": 82,
+        "peste_3_5_prinse_varianta_simpla": 15,
+        "alarme_false_3_5": 162
       }
     },
     "live": {
       "+10 min": {
-        "eroare_medie": 0.0382,
-        "eroare_varianta_simpla": 0.0525,
-        "eroare_unde_e_peste_2": 0.377,
-        "varianta_simpla_unde_e_peste_2": 0.456,
-        "peste_3_5_total": 7,
-        "peste_3_5_prinse": 2,
-        "alarme_false_3_5": 8
+        "eroare_medie": 0.0203,
+        "eroare_varianta_simpla": 0.0328,
+        "eroare_unde_e_peste_2": 0.1572,
+        "varianta_simpla_unde_e_peste_2": 0.2855,
+        "peste_3_5_total": 538,
+        "peste_3_5_prinse": 431,
+        "peste_3_5_prinse_varianta_simpla": 371,
+        "alarme_false_3_5": 74
       },
       "+20 min": {
-        "eroare_medie": 0.0509,
-        "eroare_varianta_simpla": 0.085,
-        "eroare_unde_e_peste_2": 0.537,
-        "varianta_simpla_unde_e_peste_2": 0.731,
-        "peste_3_5_total": 7,
-        "peste_3_5_prinse": 2,
-        "alarme_false_3_5": 7
+        "eroare_medie": 0.0279,
+        "eroare_varianta_simpla": 0.0557,
+        "eroare_unde_e_peste_2": 0.2175,
+        "varianta_simpla_unde_e_peste_2": 0.4815,
+        "peste_3_5_total": 525,
+        "peste_3_5_prinse": 374,
+        "peste_3_5_prinse_varianta_simpla": 259,
+        "alarme_false_3_5": 76
       },
       "+30 min": {
-        "eroare_medie": 0.0592,
-        "eroare_varianta_simpla": 0.1056,
-        "eroare_unde_e_peste_2": 0.606,
-        "varianta_simpla_unde_e_peste_2": 0.873,
-        "peste_3_5_total": 7,
-        "peste_3_5_prinse": 1,
-        "alarme_false_3_5": 8
+        "eroare_medie": 0.0334,
+        "eroare_varianta_simpla": 0.0725,
+        "eroare_unde_e_peste_2": 0.2627,
+        "varianta_simpla_unde_e_peste_2": 0.5988,
+        "peste_3_5_total": 513,
+        "peste_3_5_prinse": 337,
+        "peste_3_5_prinse_varianta_simpla": 197,
+        "alarme_false_3_5": 55
       }
     }
-  },
-  "camere_referinta": [
-    {
-      "camera_id": "cam_01",
-      "suprafata_m2": 900,
-      "tip_zona": "main_stage",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 82.5,
-      "dist_arena_m": 393.7,
-      "dist_scena_promenada_m": 429.6
-    },
-    {
-      "camera_id": "cam_02",
-      "suprafata_m2": 1150,
-      "tip_zona": "main_stage",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 27.5,
-      "dist_arena_m": 386.0,
-      "dist_scena_promenada_m": 466.7
-    },
-    {
-      "camera_id": "cam_03",
-      "suprafata_m2": 1400,
-      "tip_zona": "main_stage",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 99.1,
-      "dist_arena_m": 447.7,
-      "dist_scena_promenada_m": 473.1
-    },
-    {
-      "camera_id": "cam_011",
-      "suprafata_m2": 930,
-      "tip_zona": "main_stage",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 137.5,
-      "dist_arena_m": 408.8,
-      "dist_scena_promenada_m": 396.6
-    },
-    {
-      "camera_id": "cam_012",
-      "suprafata_m2": 1290,
-      "tip_zona": "main_stage",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 99.1,
-      "dist_arena_m": 340.2,
-      "dist_scena_promenada_m": 388.9
-    },
-    {
-      "camera_id": "cam_013",
-      "suprafata_m2": 960,
-      "tip_zona": "main_stage",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 61.5,
-      "dist_arena_m": 331.2,
-      "dist_scena_promenada_m": 429.6
-    },
-    {
-      "camera_id": "cam_014",
-      "suprafata_m2": 1130,
-      "tip_zona": "main_stage",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 148.1,
-      "dist_arena_m": 461.0,
-      "dist_scena_promenada_m": 443.4
-    },
-    {
-      "camera_id": "cam_015",
-      "suprafata_m2": 1390,
-      "tip_zona": "main_stage",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 148.1,
-      "dist_arena_m": 357.5,
-      "dist_scena_promenada_m": 352.2
-    },
-    {
-      "camera_id": "cam_016",
-      "suprafata_m2": 820,
-      "tip_zona": "main_stage",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 61.5,
-      "dist_arena_m": 440.9,
-      "dist_scena_promenada_m": 507.1
-    },
-    {
-      "camera_id": "cam_017",
-      "suprafata_m2": 1350,
-      "tip_zona": "main_stage",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 137.5,
-      "dist_arena_m": 287.1,
-      "dist_scena_promenada_m": 352.2
-    },
-    {
-      "camera_id": "cam_018",
-      "suprafata_m2": 940,
-      "tip_zona": "main_stage",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 192.5,
-      "dist_arena_m": 430.4,
-      "dist_scena_promenada_m": 369.0
-    },
-    {
-      "camera_id": "cam_019",
-      "suprafata_m2": 920,
-      "tip_zona": "main_stage",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 137.5,
-      "dist_arena_m": 501.8,
-      "dist_scena_promenada_m": 518.9
-    },
-    {
-      "camera_id": "cam_020",
-      "suprafata_m2": 890,
-      "tip_zona": "main_stage",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 113.4,
-      "dist_arena_m": 276.4,
-      "dist_scena_promenada_m": 396.6
-    },
-    {
-      "camera_id": "cam_021",
-      "suprafata_m2": 1300,
-      "tip_zona": "main_stage",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 176.1,
-      "dist_arena_m": 307.5,
-      "dist_scena_promenada_m": 311.1
-    },
-    {
-      "camera_id": "cam_022",
-      "suprafata_m2": 1120,
-      "tip_zona": "main_stage",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 113.4,
-      "dist_arena_m": 495.8,
-      "dist_scena_promenada_m": 550.0
-    },
-    {
-      "camera_id": "cam_023",
-      "suprafata_m2": 1150,
-      "tip_zona": "main_stage",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 176.1,
-      "dist_arena_m": 513.7,
-      "dist_scena_promenada_m": 491.9
-    },
-    {
-      "camera_id": "cam_024",
-      "suprafata_m2": 890,
-      "tip_zona": "main_stage",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 200.2,
-      "dist_arena_m": 480.3,
-      "dist_scena_promenada_m": 418.9
-    },
-    {
-      "camera_id": "cam_025",
-      "suprafata_m2": 1150,
-      "tip_zona": "main_stage",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 200.2,
-      "dist_arena_m": 382.0,
-      "dist_scena_promenada_m": 320.7
-    },
-    {
-      "camera_id": "cam_026",
-      "suprafata_m2": 890,
-      "tip_zona": "main_stage",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 221.7,
-      "dist_arena_m": 335.7,
-      "dist_scena_promenada_m": 275.0
-    },
-    {
-      "camera_id": "cam_09",
-      "suprafata_m2": 600,
-      "tip_zona": "arena",
-      "scena_apropiata": "arena",
-      "dist_main_stage_m": 393.7,
-      "dist_arena_m": 82.5,
-      "dist_scena_promenada_m": 280.5
-    },
-    {
-      "camera_id": "cam_027",
-      "suprafata_m2": 880,
-      "tip_zona": "arena",
-      "scena_apropiata": "arena",
-      "dist_main_stage_m": 340.1,
-      "dist_arena_m": 99.2,
-      "dist_scena_promenada_m": 275.0
-    },
-    {
-      "camera_id": "cam_028",
-      "suprafata_m2": 840,
-      "tip_zona": "arena",
-      "scena_apropiata": "arena",
-      "dist_main_stage_m": 386.0,
-      "dist_arena_m": 27.5,
-      "dist_scena_promenada_m": 334.6
-    },
-    {
-      "camera_id": "cam_029",
-      "suprafata_m2": 870,
-      "tip_zona": "arena",
-      "scena_apropiata": "arena",
-      "dist_main_stage_m": 408.8,
-      "dist_arena_m": 137.5,
-      "dist_scena_promenada_m": 226.8
-    },
-    {
-      "camera_id": "cam_030",
-      "suprafata_m2": 570,
-      "tip_zona": "arena",
-      "scena_apropiata": "arena",
-      "dist_main_stage_m": 447.6,
-      "dist_arena_m": 99.1,
-      "dist_scena_promenada_m": 296.2
-    },
-    {
-      "camera_id": "cam_031",
-      "suprafata_m2": 850,
-      "tip_zona": "arena",
-      "scena_apropiata": "arena",
-      "dist_main_stage_m": 440.8,
-      "dist_arena_m": 61.5,
-      "dist_scena_promenada_m": 347.8
-    },
-    {
-      "camera_id": "cam_032",
-      "suprafata_m2": 660,
-      "tip_zona": "arena",
-      "scena_apropiata": "arena",
-      "dist_main_stage_m": 461.0,
-      "dist_arena_m": 148.1,
-      "dist_scena_promenada_m": 246.0
-    },
-    {
-      "camera_id": "cam_033",
-      "suprafata_m2": 680,
-      "tip_zona": "arena",
-      "scena_apropiata": "arena",
-      "dist_main_stage_m": 331.1,
-      "dist_arena_m": 61.5,
-      "dist_scena_promenada_m": 330.0
-    },
-    {
-      "camera_id": "cam_034",
-      "suprafata_m2": 510,
-      "tip_zona": "arena",
-      "scena_apropiata": "arena",
-      "dist_main_stage_m": 357.5,
-      "dist_arena_m": 148.1,
-      "dist_scena_promenada_m": 220.0
-    },
-    {
-      "camera_id": "cam_10",
-      "suprafata_m2": 300,
-      "tip_zona": "bar_arena",
-      "scena_apropiata": "arena",
-      "dist_main_stage_m": 531.1,
-      "dist_arena_m": 221.7,
-      "dist_scena_promenada_m": 233.4
-    },
-    {
-      "camera_id": "cam_035",
-      "suprafata_m2": 360,
-      "tip_zona": "bar_arena",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 553.4,
-      "dist_arena_m": 270.8,
-      "dist_scena_promenada_m": 198.3
-    },
-    {
-      "camera_id": "cam_036",
-      "suprafata_m2": 280,
-      "tip_zona": "bar_arena",
-      "scena_apropiata": "arena",
-      "dist_main_stage_m": 582.7,
-      "dist_arena_m": 253.5,
-      "dist_scena_promenada_m": 275.0
-    },
-    {
-      "camera_id": "cam_037",
-      "suprafata_m2": 320,
-      "tip_zona": "bar_arena",
-      "scena_apropiata": "arena",
-      "dist_main_stage_m": 513.7,
-      "dist_arena_m": 176.1,
-      "dist_scena_promenada_m": 275.0
-    },
-    {
-      "camera_id": "cam_038",
-      "suprafata_m2": 430,
-      "tip_zona": "bar_arena",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 480.2,
-      "dist_arena_m": 200.2,
-      "dist_scena_promenada_m": 198.3
-    },
-    {
-      "camera_id": "cam_039",
-      "suprafata_m2": 230,
-      "tip_zona": "bar_arena",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 504.8,
-      "dist_arena_m": 253.5,
-      "dist_scena_promenada_m": 155.6
-    },
-    {
-      "camera_id": "cam_08",
-      "suprafata_m2": 250,
-      "tip_zona": "toalete",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 292.3,
-      "dist_arena_m": 253.5,
-      "dist_scena_promenada_m": 198.3
-    },
-    {
-      "camera_id": "cam_040",
-      "suprafata_m2": 260,
-      "tip_zona": "toalete",
-      "scena_apropiata": "arena",
-      "dist_main_stage_m": 259.4,
-      "dist_arena_m": 214.8,
-      "dist_scena_promenada_m": 246.0
-    },
-    {
-      "camera_id": "cam_041",
-      "suprafata_m2": 170,
-      "tip_zona": "toalete",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 331.1,
-      "dist_arena_m": 297.4,
-      "dist_scena_promenada_m": 155.6
-    },
-    {
-      "camera_id": "cam_042",
-      "suprafata_m2": 290,
-      "tip_zona": "toalete",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 253.5,
-      "dist_arena_m": 292.3,
-      "dist_scena_promenada_m": 233.4
-    },
-    {
-      "camera_id": "cam_043",
-      "suprafata_m2": 290,
-      "tip_zona": "toalete",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 335.7,
-      "dist_arena_m": 221.7,
-      "dist_scena_promenada_m": 174.0
-    },
-    {
-      "camera_id": "cam_044",
-      "suprafata_m2": 220,
-      "tip_zona": "toalete",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 214.8,
-      "dist_arena_m": 259.4,
-      "dist_scena_promenada_m": 275.0
-    },
-    {
-      "camera_id": "cam_045",
-      "suprafata_m2": 210,
-      "tip_zona": "toalete",
-      "scena_apropiata": "arena",
-      "dist_main_stage_m": 307.4,
-      "dist_arena_m": 176.1,
-      "dist_scena_promenada_m": 226.8
-    },
-    {
-      "camera_id": "cam_046",
-      "suprafata_m2": 160,
-      "tip_zona": "toalete",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 297.4,
-      "dist_arena_m": 331.1,
-      "dist_scena_promenada_m": 198.3
-    },
-    {
-      "camera_id": "cam_047",
-      "suprafata_m2": 180,
-      "tip_zona": "toalete",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 369.9,
-      "dist_arena_m": 270.8,
-      "dist_scena_promenada_m": 123.0
-    },
-    {
-      "camera_id": "cam_048",
-      "suprafata_m2": 350,
-      "tip_zona": "bar_main",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 253.5,
-      "dist_arena_m": 504.8,
-      "dist_scena_promenada_m": 400.4
-    },
-    {
-      "camera_id": "cam_049",
-      "suprafata_m2": 250,
-      "tip_zona": "bar_main",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 270.8,
-      "dist_arena_m": 553.4,
-      "dist_scena_promenada_m": 453.6
-    },
-    {
-      "camera_id": "cam_050",
-      "suprafata_m2": 410,
-      "tip_zona": "bar_main",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 247.5,
-      "dist_arena_m": 457.7,
-      "dist_scena_promenada_m": 347.9
-    },
-    {
-      "camera_id": "cam_051",
-      "suprafata_m2": 340,
-      "tip_zona": "bar_main",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 307.4,
-      "dist_arena_m": 533.9,
-      "dist_scena_promenada_m": 388.9
-    },
-    {
-      "camera_id": "cam_052",
-      "suprafata_m2": 310,
-      "tip_zona": "bar_main",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 221.7,
-      "dist_arena_m": 531.1,
-      "dist_scena_promenada_m": 469.9
-    },
-    {
-      "camera_id": "cam_053",
-      "suprafata_m2": 210,
-      "tip_zona": "bar_main",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 321.8,
-      "dist_arena_m": 580.1,
-      "dist_scena_promenada_m": 443.4
-    },
-    {
-      "camera_id": "cam_06",
-      "suprafata_m2": 1150,
-      "tip_zona": "promenada",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 344.5,
-      "dist_arena_m": 374.0,
-      "dist_scena_promenada_m": 173.9
-    },
-    {
-      "camera_id": "cam_054",
-      "suprafata_m2": 870,
-      "tip_zona": "promenada",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 321.8,
-      "dist_arena_m": 408.8,
-      "dist_scena_promenada_m": 226.8
-    },
-    {
-      "camera_id": "cam_055",
-      "suprafata_m2": 1160,
-      "tip_zona": "promenada",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 393.7,
-      "dist_arena_m": 419.7,
-      "dist_scena_promenada_m": 165.0
-    },
-    {
-      "camera_id": "cam_056",
-      "suprafata_m2": 810,
-      "tip_zona": "promenada",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 374.0,
-      "dist_arena_m": 344.5,
-      "dist_scena_promenada_m": 123.0
-    },
-    {
-      "camera_id": "cam_057",
-      "suprafata_m2": 1190,
-      "tip_zona": "promenada",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 270.8,
-      "dist_arena_m": 370.0,
-      "dist_scena_promenada_m": 246.0
-    },
-    {
-      "camera_id": "cam_058",
-      "suprafata_m2": 1270,
-      "tip_zona": "promenada",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 374.0,
-      "dist_arena_m": 451.0,
-      "dist_scena_promenada_m": 220.0
-    },
-    {
-      "camera_id": "cam_059",
-      "suprafata_m2": 1170,
-      "tip_zona": "promenada",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 419.7,
-      "dist_arena_m": 393.7,
-      "dist_scena_promenada_m": 110.0
-    },
-    {
-      "camera_id": "cam_060",
-      "suprafata_m2": 930,
-      "tip_zona": "promenada",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 307.4,
-      "dist_arena_m": 447.6,
-      "dist_scena_promenada_m": 280.5
-    },
-    {
-      "camera_id": "cam_061",
-      "suprafata_m2": 1470,
-      "tip_zona": "promenada",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 408.8,
-      "dist_arena_m": 321.8,
-      "dist_scena_promenada_m": 77.8
-    },
-    {
-      "camera_id": "cam_062",
-      "suprafata_m2": 1020,
-      "tip_zona": "promenada",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 444.3,
-      "dist_arena_m": 467.6,
-      "dist_scena_promenada_m": 174.0
-    },
-    {
-      "camera_id": "cam_063",
-      "suprafata_m2": 1010,
-      "tip_zona": "promenada",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 427.0,
-      "dist_arena_m": 495.8,
-      "dist_scena_promenada_m": 226.8
-    },
-    {
-      "camera_id": "cam_064",
-      "suprafata_m2": 1330,
-      "tip_zona": "promenada",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 467.5,
-      "dist_arena_m": 444.3,
-      "dist_scena_promenada_m": 123.0
-    },
-    {
-      "camera_id": "cam_065",
-      "suprafata_m2": 1240,
-      "tip_zona": "promenada",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 253.5,
-      "dist_arena_m": 412.5,
-      "dist_scena_promenada_m": 296.2
-    },
-    {
-      "camera_id": "cam_066",
-      "suprafata_m2": 1240,
-      "tip_zona": "promenada",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 361.7,
-      "dist_arena_m": 486.5,
-      "dist_scena_promenada_m": 275.0
-    },
-    {
-      "camera_id": "cam_067",
-      "suprafata_m2": 1300,
-      "tip_zona": "promenada",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 451.0,
-      "dist_arena_m": 374.0,
-      "dist_scena_promenada_m": 55.0
-    },
-    {
-      "camera_id": "cam_068",
-      "suprafata_m2": 810,
-      "tip_zona": "promenada",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 416.2,
-      "dist_arena_m": 528.3,
-      "dist_scena_promenada_m": 280.5
-    },
-    {
-      "camera_id": "cam_069",
-      "suprafata_m2": 1460,
-      "tip_zona": "promenada",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 495.8,
-      "dist_arena_m": 427.0,
-      "dist_scena_promenada_m": 77.8
-    },
-    {
-      "camera_id": "cam_070",
-      "suprafata_m2": 1260,
-      "tip_zona": "promenada",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 447.6,
-      "dist_arena_m": 307.4,
-      "dist_scena_promenada_m": 55.0
-    },
-    {
-      "camera_id": "cam_071",
-      "suprafata_m2": 1260,
-      "tip_zona": "promenada",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 302.5,
-      "dist_arena_m": 489.6,
-      "dist_scena_promenada_m": 334.6
-    },
-    {
-      "camera_id": "cam_072",
-      "suprafata_m2": 1170,
-      "tip_zona": "promenada",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 495.8,
-      "dist_arena_m": 516.7,
-      "dist_scena_promenada_m": 198.3
-    },
-    {
-      "camera_id": "cam_073",
-      "suprafata_m2": 1120,
-      "tip_zona": "promenada",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 357.4,
-      "dist_arena_m": 525.4,
-      "dist_scena_promenada_m": 330.0
-    },
-    {
-      "camera_id": "cam_074",
-      "suprafata_m2": 710,
-      "tip_zona": "scena_promenada",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 486.5,
-      "dist_arena_m": 361.7,
-      "dist_scena_promenada_m": 0.1
-    },
-    {
-      "camera_id": "cam_075",
-      "suprafata_m2": 650,
-      "tip_zona": "scena_promenada",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 525.3,
-      "dist_arena_m": 357.4,
-      "dist_scena_promenada_m": 55.0
-    },
-    {
-      "camera_id": "cam_076",
-      "suprafata_m2": 700,
-      "tip_zona": "scena_promenada",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 528.3,
-      "dist_arena_m": 416.2,
-      "dist_scena_promenada_m": 55.1
-    },
-    {
-      "camera_id": "cam_077",
-      "suprafata_m2": 670,
-      "tip_zona": "scena_promenada",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 489.6,
-      "dist_arena_m": 302.5,
-      "dist_scena_promenada_m": 77.8
-    },
-    {
-      "camera_id": "cam_04",
-      "suprafata_m2": 1100,
-      "tip_zona": "food_court",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 412.6,
-      "dist_arena_m": 564.3,
-      "dist_scena_promenada_m": 334.6
-    },
-    {
-      "camera_id": "cam_078",
-      "suprafata_m2": 930,
-      "tip_zona": "food_court",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 361.7,
-      "dist_arena_m": 566.9,
-      "dist_scena_promenada_m": 385.0
-    },
-    {
-      "camera_id": "cam_079",
-      "suprafata_m2": 1160,
-      "tip_zona": "food_court",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 470.8,
-      "dist_arena_m": 572.3,
-      "dist_scena_promenada_m": 296.2
-    },
-    {
-      "camera_id": "cam_080",
-      "suprafata_m2": 1200,
-      "tip_zona": "food_court",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 467.5,
-      "dist_arena_m": 605.7,
-      "dist_scena_promenada_m": 347.9
-    },
-    {
-      "camera_id": "cam_081",
-      "suprafata_m2": 1190,
-      "tip_zona": "food_court",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 416.2,
-      "dist_arena_m": 603.2,
-      "dist_scena_promenada_m": 388.9
-    },
-    {
-      "camera_id": "cam_082",
-      "suprafata_m2": 1210,
-      "tip_zona": "food_court",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 480.3,
-      "dist_arena_m": 542.4,
-      "dist_scena_promenada_m": 246.0
-    },
-    {
-      "camera_id": "cam_083",
-      "suprafata_m2": 580,
-      "tip_zona": "vip",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 533.9,
-      "dist_arena_m": 307.4,
-      "dist_scena_promenada_m": 123.0
-    },
-    {
-      "camera_id": "cam_084",
-      "suprafata_m2": 490,
-      "tip_zona": "vip",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 580.1,
-      "dist_arena_m": 321.8,
-      "dist_scena_promenada_m": 173.9
-    },
-    {
-      "camera_id": "cam_085",
-      "suprafata_m2": 510,
-      "tip_zona": "vip",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 566.9,
-      "dist_arena_m": 361.7,
-      "dist_scena_promenada_m": 110.0
-    },
-    {
-      "camera_id": "cam_086",
-      "suprafata_m2": 310,
-      "tip_zona": "vip",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 610.6,
-      "dist_arena_m": 374.0,
-      "dist_scena_promenada_m": 165.0
-    },
-    {
-      "camera_id": "cam_087",
-      "suprafata_m2": 920,
-      "tip_zona": "atractii",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 590.5,
-      "dist_arena_m": 534.0,
-      "dist_scena_promenada_m": 174.0
-    },
-    {
-      "camera_id": "cam_088",
-      "suprafata_m2": 1150,
-      "tip_zona": "atractii",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 567.0,
-      "dist_arena_m": 548.0,
-      "dist_scena_promenada_m": 198.3
-    },
-    {
-      "camera_id": "cam_089",
-      "suprafata_m2": 1190,
-      "tip_zona": "atractii",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 618.0,
-      "dist_arena_m": 525.4,
-      "dist_scena_promenada_m": 165.0
-    },
-    {
-      "camera_id": "cam_090",
-      "suprafata_m2": 1150,
-      "tip_zona": "atractii",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 542.4,
-      "dist_arena_m": 480.3,
-      "dist_scena_promenada_m": 123.0
-    },
-    {
-      "camera_id": "cam_091",
-      "suprafata_m2": 670,
-      "tip_zona": "atractii",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 639.7,
-      "dist_arena_m": 587.9,
-      "dist_scena_promenada_m": 226.8
-    },
-    {
-      "camera_id": "cam_092",
-      "suprafata_m2": 1050,
-      "tip_zona": "atractii",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 572.3,
-      "dist_arena_m": 470.8,
-      "dist_scena_promenada_m": 110.0
-    },
-    {
-      "camera_id": "cam_093",
-      "suprafata_m2": 1060,
-      "tip_zona": "atractii",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 618.0,
-      "dist_arena_m": 600.6,
-      "dist_scena_promenada_m": 246.0
-    },
-    {
-      "camera_id": "cam_094",
-      "suprafata_m2": 780,
-      "tip_zona": "atractii",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 665.2,
-      "dist_arena_m": 580.1,
-      "dist_scena_promenada_m": 220.0
-    },
-    {
-      "camera_id": "cam_095",
-      "suprafata_m2": 630,
-      "tip_zona": "atractii",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 516.7,
-      "dist_arena_m": 495.8,
-      "dist_scena_promenada_m": 155.6
-    },
-    {
-      "camera_id": "cam_096",
-      "suprafata_m2": 740,
-      "tip_zona": "atractii",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 649.0,
-      "dist_arena_m": 522.5,
-      "dist_scena_promenada_m": 174.0
-    },
-    {
-      "camera_id": "cam_097",
-      "suprafata_m2": 900,
-      "tip_zona": "atractii",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 548.0,
-      "dist_arena_m": 567.0,
-      "dist_scena_promenada_m": 233.4
-    },
-    {
-      "camera_id": "cam_098",
-      "suprafata_m2": 890,
-      "tip_zona": "atractii",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 605.6,
-      "dist_arena_m": 467.5,
-      "dist_scena_promenada_m": 123.0
-    },
-    {
-      "camera_id": "cam_07",
-      "suprafata_m2": 500,
-      "tip_zona": "poarta",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 758.6,
-      "dist_arena_m": 548.0,
-      "dist_scena_promenada_m": 275.0
-    },
-    {
-      "camera_id": "cam_099",
-      "suprafata_m2": 450,
-      "tip_zona": "poarta",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 721.9,
-      "dist_arena_m": 495.8,
-      "dist_scena_promenada_m": 246.0
-    },
-    {
-      "camera_id": "cam_100",
-      "suprafata_m2": 470,
-      "tip_zona": "poarta",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 797.5,
-      "dist_arena_m": 600.6,
-      "dist_scena_promenada_m": 311.1
-    },
-    {
-      "camera_id": "cam_101",
-      "suprafata_m2": 420,
-      "tip_zona": "poarta",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 719.8,
-      "dist_arena_m": 534.0,
-      "dist_scena_promenada_m": 233.4
-    },
-    {
-      "camera_id": "cam_102",
-      "suprafata_m2": 440,
-      "tip_zona": "poarta",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 680.9,
-      "dist_arena_m": 480.3,
-      "dist_scena_promenada_m": 198.3
-    },
-    {
-      "camera_id": "cam_103",
-      "suprafata_m2": 490,
-      "tip_zona": "poarta",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 760.6,
-      "dist_arena_m": 587.9,
-      "dist_scena_promenada_m": 275.0
-    },
-    {
-      "camera_id": "cam_05",
-      "suprafata_m2": 2000,
-      "tip_zona": "plaja",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 525.4,
-      "dist_arena_m": 683.1,
-      "dist_scena_promenada_m": 418.9
-    },
-    {
-      "camera_id": "cam_104",
-      "suprafata_m2": 1840,
-      "tip_zona": "plaja",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 534.0,
-      "dist_arena_m": 719.8,
-      "dist_scena_promenada_m": 469.9
-    },
-    {
-      "camera_id": "cam_105",
-      "suprafata_m2": 2330,
-      "tip_zona": "plaja",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 470.8,
-      "dist_arena_m": 642.0,
-      "dist_scena_promenada_m": 400.4
-    },
-    {
-      "camera_id": "cam_106",
-      "suprafata_m2": 2390,
-      "tip_zona": "plaja",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 522.5,
-      "dist_arena_m": 649.1,
-      "dist_scena_promenada_m": 369.0
-    },
-    {
-      "camera_id": "cam_107",
-      "suprafata_m2": 1910,
-      "tip_zona": "plaja",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 580.1,
-      "dist_arena_m": 726.0,
-      "dist_scena_promenada_m": 443.4
-    },
-    {
-      "camera_id": "cam_108",
-      "suprafata_m2": 2210,
-      "tip_zona": "plaja",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 480.3,
-      "dist_arena_m": 680.9,
-      "dist_scena_promenada_m": 453.6
-    },
-    {
-      "camera_id": "cam_109",
-      "suprafata_m2": 2160,
-      "tip_zona": "plaja",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 587.9,
-      "dist_arena_m": 760.6,
-      "dist_scena_promenada_m": 491.9
-    },
-    {
-      "camera_id": "cam_110",
-      "suprafata_m2": 2360,
-      "tip_zona": "plaja",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 577.5,
-      "dist_arena_m": 694.1,
-      "dist_scena_promenada_m": 396.6
-    },
-    {
-      "camera_id": "cam_111",
-      "suprafata_m2": 2250,
-      "tip_zona": "plaja",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 525.4,
-      "dist_arena_m": 618.0,
-      "dist_scena_promenada_m": 320.7
-    },
-    {
-      "camera_id": "cam_112",
-      "suprafata_m2": 2280,
-      "tip_zona": "plaja",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 548.0,
-      "dist_arena_m": 758.6,
-      "dist_scena_promenada_m": 521.8
-    },
-    {
-      "camera_id": "cam_113",
-      "suprafata_m2": 1940,
-      "tip_zona": "plaja",
-      "scena_apropiata": "main_stage",
-      "dist_main_stage_m": 427.0,
-      "dist_arena_m": 644.4,
-      "dist_scena_promenada_m": 443.4
-    },
-    {
-      "camera_id": "cam_114",
-      "suprafata_m2": 2300,
-      "tip_zona": "plaja",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 580.1,
-      "dist_arena_m": 665.2,
-      "dist_scena_promenada_m": 352.2
-    },
-    {
-      "camera_id": "cam_115",
-      "suprafata_m2": 1520,
-      "tip_zona": "piata_intrare",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 687.5,
-      "dist_arena_m": 444.3,
-      "dist_scena_promenada_m": 226.8
-    },
-    {
-      "camera_id": "cam_116",
-      "suprafata_m2": 1260,
-      "tip_zona": "piata_intrare",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 644.4,
-      "dist_arena_m": 427.0,
-      "dist_scena_promenada_m": 173.9
-    },
-    {
-      "camera_id": "cam_117",
-      "suprafata_m2": 1230,
-      "tip_zona": "piata_intrare",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 655.9,
-      "dist_arena_m": 393.7,
-      "dist_scena_promenada_m": 220.0
-    },
-    {
-      "camera_id": "cam_118",
-      "suprafata_m2": 1250,
-      "tip_zona": "piata_intrare",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 603.1,
-      "dist_arena_m": 416.2,
-      "dist_scena_promenada_m": 123.0
-    },
-    {
-      "camera_id": "cam_119",
-      "suprafata_m2": 180,
-      "tip_zona": "medical",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 534.0,
-      "dist_arena_m": 590.5,
-      "dist_scena_promenada_m": 275.0
-    },
-    {
-      "camera_id": "cam_120",
-      "suprafata_m2": 170,
-      "tip_zona": "medical",
-      "scena_apropiata": "scena_promenada",
-      "dist_main_stage_m": 600.6,
-      "dist_arena_m": 618.0,
-      "dist_scena_promenada_m": 275.0
-    }
-  ]
+  }
 }

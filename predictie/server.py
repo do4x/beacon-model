@@ -8,7 +8,7 @@ GET  /heatmap?ts=2026-08-15T22:40   heatmap la ora exacta (sau ?plus=10); &geome
 GET  /geometrie                     structurile hartii, o singura data
 POST /live                          un snapshot nou de la camere, formatul snapshot-heatmap.json
 """
-# NU are nevoie de randuri_referinta.jsonl (fisierul mare de antrenare). Ajung fisierele mici:
+# NU are nevoie de istoricul de antrenare. Ajung fisierele mici:
 # predictie/modele/, heatmaps/*.json, locatii/locatii.json, snapshot-heatmap.json, timetable + artisti.
 
 from __future__ import annotations

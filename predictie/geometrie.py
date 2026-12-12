@@ -67,6 +67,7 @@ class Harta:
         for s in SCENE:
             p = pozitii[STRUCTURI_SCENE[s]]
             t[f"dist_{s}_m"] = np.hypot(cx - p["x_m"], cy - p["y_m"])
+        t["x_m"], t["y_m"] = cx, cy
         t["scena_apropiata"] = [SCENE[i] for i in t[[f"dist_{s}_m" for s in SCENE]].to_numpy().argmin(1)]
         self.trasaturi = t[COL_CAMERA]
 

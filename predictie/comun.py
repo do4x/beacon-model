@@ -1,7 +1,6 @@
 """Cod comun: citirea JSON-urilor si calculul coloanelor de intrare.
 
-Antrenarea si predictia folosesc aceleasi nume de coloane. `trasaturi_program` reproduce
-coloanele din randuri_referinta.jsonl pornind de la timetable + artisti (vezi teste.py).
+Antrenarea si predictia folosesc exact aceleasi functii, pe aceleasi JSON-uri (timetable + artisti).
 """
 from __future__ import annotations
 
@@ -21,19 +20,20 @@ SCENE = ("main_stage", "arena", "scena_promenada")
 ALIAS_SCENE = {"center_stage": "main_stage", "central_stage": "main_stage", "scena_02": "arena", "scena_01": "scena_promenada"}
 ZONE = ("arena", "atractii", "bar_arena", "bar_main", "food_court", "main_stage", "medical", "piata_intrare",
         "plaja", "poarta", "promenada", "scena_promenada", "toalete", "vip")
-GENURI = ("electronic", "hip-hop", "manele", "pop", "rock", "trap")
 CATEGORII = {"tip_zona": ZONE, "scena_apropiata": SCENE, "scena_headliner": SCENE}
 
 ORA_ZERO = time(18, 0)          # minut_din_seara = 0
-CAPACITATE_IMPLICITA = 90000    # procent_capacitate din fisierul de referinta
+CAPACITATE_IMPLICITA = 90000
 FEREASTRA_FINAL_MIN = 90        # cat timp dupa concert mai conteaza "concert terminat"
 POPULARITATE_IMPLICITA = {"headliner": 85, "co-headliner": 75}  # doar cand artistul lipseste
 
 COL_PROGRAM = ["concert_in_desfasurare", "minute_pana_la_concert", "popularitate_concert", "minute_de_la_final_concert",
-               "popularitate_concert_terminat", "minute_pana_la_headliner", "minute_de_la_final_headliner", "concerte_simultane"]
+               "popularitate_concert_terminat", "minute_pana_la_headliner", "minute_de_la_final_headliner", "concerte_simultane",
+               *[f"pop_acum_{s}" for s in SCENE], "minute_de_la_un_final", "minute_pana_la_ultimul_final",
+               "minute_de_la_deschidere", "minute_pana_la_inchidere", "minute_pana_la_artificii"]
 COL_NOAPTE = ["popularitate_headliner", "scena_headliner", "nr_concerte_seara", "forta_lineup",
               "weekend", "sarbatoare", "eveniment_concurent"]
-COL_CAMERA = ["tip_zona", "scena_apropiata", "dist_main_stage_m", "dist_arena_m", "dist_scena_promenada_m"]
+COL_CAMERA = ["tip_zona", "scena_apropiata", "dist_main_stage_m", "dist_arena_m", "dist_scena_promenada_m", "x_m", "y_m"]
 
 
 class DateInvalide(ValueError):
@@ -60,6 +60,7 @@ class Noapte:
     sarbatoare: bool
     eveniment_concurent: bool
     nume: str = ""
+    artificii: datetime | None = None
     avertismente: list[str] = field(default_factory=list)
 
     @property
@@ -120,7 +121,7 @@ def incarca_nopti(program: Path, artisti: Path) -> list[Noapte]:
         vanzari = sorted(((v["zile_inainte"], v["vandute"]) for v in p.get("bilete", {}).get("vanzari", [])), reverse=True)
         nopti[zi] = Noapte(p["noapte_id"], zi, _moment(p.get("deschidere_porti", "18:00"), zi), _moment(p.get("inchidere", "03:00"), zi),
                            p.get("capacitate") or CAPACITATE_IMPLICITA, vanzari, concerte, bool(p.get("sarbatoare")),
-                           bool(p.get("evenimente_concurente")), p.get("eveniment", ""), avert)
+                           bool(p.get("evenimente_concurente")), p.get("eveniment", ""), _moment(p["artificii"], zi) if p.get("artificii") else None, avert)
     return [nopti[z] for z in sorted(nopti)]
 
 
@@ -153,13 +154,19 @@ def trasaturi_program(n: Noapte, scena: str, ts: datetime) -> dict:
     if gata and minute(ts, gata.final) > FEREASTRA_FINAL_MIN:
         gata = None
     nan = math.nan
+    finaluri = [minute(ts, c.final) for c in n.concerte if c.final < ts]
+    pe_scene = {f"pop_acum_{s}": max((c.popularitate for c in n.concerte if c.scena == s and c.start <= ts <= c.final), default=0) for s in SCENE}
     return {"concert_in_desfasurare": activ is not None,
             "minute_pana_la_concert": minute(urm.start, ts) if urm else nan,
             "popularitate_concert": (activ or urm).popularitate if activ or urm else nan,
             "minute_de_la_final_concert": minute(ts, gata.final) if gata else nan,
             "popularitate_concert_terminat": gata.popularitate if gata else nan,
             "minute_pana_la_headliner": minute(h.start, ts), "minute_de_la_final_headliner": minute(ts, h.final),
-            "concerte_simultane": sum(c.start <= ts <= c.final for c in n.concerte)}
+            "concerte_simultane": sum(c.start <= ts <= c.final for c in n.concerte), **pe_scene,
+            "minute_de_la_un_final": min(finaluri, default=nan),
+            "minute_pana_la_ultimul_final": minute(max(c.final for c in n.concerte), ts),
+            "minute_de_la_deschidere": minute(ts, n.deschidere), "minute_pana_la_inchidere": minute(n.inchidere, ts),
+            "minute_pana_la_artificii": minute(n.artificii, ts) if n.artificii else nan}
 
 
 def pregateste(df: pd.DataFrame) -> pd.DataFrame:

@@ -1,17 +1,11 @@
 """python teste.py"""
-# !!! ARE NEVOIE DE UN FISIER MARE, LOCAL: heatmaps/randuri_referinta.jsonl (~245 MB)
-# Doar TestTrasaturi il citeste. Fara el merg: python teste.py TestPredictor
-# Nu e in git (GitHub refuza fisierele peste 100 MB). In git se pune doar arhiva .gz (~6 MB).
-# Dupa clonare, din radacina proiectului:  gunzip -k heatmaps/randuri_referinta.jsonl.gz
-
 import copy
 import unittest
 from datetime import datetime, timedelta
 
 import numpy as np
-import pandas as pd
 
-from comun import AICI, COL_NOAPTE, COL_PROGRAM, RADACINA, DateInvalide, incarca_nopti, trasaturi_noapte, trasaturi_program
+from comun import AICI, RADACINA, DateInvalide
 from geometrie import citeste_json
 from prezice import Predictor
 
@@ -20,19 +14,19 @@ ACUM = datetime(2026, 8, 15, 22, 30)
 SCENA = RADACINA / "heatmaps" / "2230-headliner-central-stage.json"
 
 
-class TestTrasaturi(unittest.TestCase):
-    def test_identice_cu_fisierul_de_antrenare(self):
-        d = pd.read_json(RADACINA / "heatmaps" / "randuri_referinta.jsonl", lines=True)
-        d = d[d.zile_inainte == 1].drop_duplicates(["noapte_id", "scena_apropiata", "minut_din_seara"])
-        nopti = {n.id: n for n in incarca_nopti(DEMO / "program", DEMO / "artisti")}
-        calc = pd.DataFrame([{**trasaturi_noapte(nopti[r.noapte_id]), **trasaturi_program(
-            nopti[r.noapte_id], r.scena_apropiata, nopti[r.noapte_id].zero + timedelta(minutes=r.minut_din_seara))} for r in d.itertuples()])
-        for c in COL_NOAPTE + COL_PROGRAM:
-            with self.subTest(coloana=c):
-                if c == "scena_headliner":
-                    self.assertEqual(list(calc[c]), list(d[c]))
-                else:
-                    np.testing.assert_allclose(calc[c].astype(float), d[c].astype(float), atol=2e-3)
+class TestSimulare(unittest.TestCase):
+    def test_noaptea_de_referinta_seamana_cu_scenele(self):
+        from antreneaza import citeste_istoric
+        istoric = {s["ts"]: s["densitate_camere_m2"] for s in citeste_istoric(AICI / "istoric")}
+        for f in sorted((RADACINA / "heatmaps").glob("*.json")):
+            scena = citeste_json(f)
+            ts = datetime.fromisoformat(scena["ts"])
+            sim = istoric[ts.replace(minute=ts.minute // 10 * 10).isoformat(timespec="minutes")]
+            with self.subTest(scena=f.stem):
+                a, b = np.array([(sim[c["camera_id"]], c["densitate_m2"]) for c in scena["camere"]]).T
+                self.assertGreater(np.corrcoef(a, b)[0, 1], 0.88)
+                oameni = sum(sim[c["camera_id"]] * c["suprafata_detinuta_m2"] for c in scena["camere"])
+                self.assertAlmostEqual(oameni / scena["total_persoane_camere"], 1, delta=0.06)
 
 
 class TestPredictor(unittest.TestCase):
