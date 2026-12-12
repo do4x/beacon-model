@@ -1,0 +1,4573 @@
+{
+  "ts": "2026-08-15T22:30",
+  "numarare_unica": true,
+  "nota": "Suprafețele deținute nu se suprapun, deci fiecare om e numărat de o singură cameră. Primele 10 camere sunt cam_01–cam_10 din datele mock, cu valorile lor de la 22:30.",
+  "numar_camere": 120,
+  "suprafata_acoperita_m2": 113980,
+  "suprafata_festival_m2": 210000,
+  "total_persoane_camere": 72014,
+  "checkin_total_zi": 84700,
+  "scalat_de_plafon": false,
+  "camere": [
+    {
+      "camera_id": "cam_01",
+      "tip_zona": "main_stage",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.929741,
+        "lon": 28.617401
+      },
+      "camp_vizual_detinut": [
+        [
+          43.929606,
+          28.617214
+        ],
+        [
+          43.929606,
+          28.617588
+        ],
+        [
+          43.929876,
+          28.617588
+        ],
+        [
+          43.929876,
+          28.617214
+        ],
+        [
+          43.929606,
+          28.617214
+        ]
+      ],
+      "suprafata_detinuta_m2": 900,
+      "persoane": 4198,
+      "densitate_m2": 4.664,
+      "distanta_echiv_m": 0.46,
+      "culoare": "rosu",
+      "intensitate": 1,
+      "incredere": 0.84
+    },
+    {
+      "camera_id": "cam_02",
+      "tip_zona": "main_stage",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.929247,
+        "lon": 28.617401
+      },
+      "camp_vizual_detinut": [
+        [
+          43.929095,
+          28.61719
+        ],
+        [
+          43.929095,
+          28.617613
+        ],
+        [
+          43.929399,
+          28.617613
+        ],
+        [
+          43.929399,
+          28.61719
+        ],
+        [
+          43.929095,
+          28.61719
+        ]
+      ],
+      "suprafata_detinuta_m2": 1150,
+      "persoane": 3395,
+      "densitate_m2": 2.952,
+      "distanta_echiv_m": 0.58,
+      "culoare": "portocaliu",
+      "intensitate": 0.738,
+      "incredere": 0.87
+    },
+    {
+      "camera_id": "cam_03",
+      "tip_zona": "main_stage",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.929741,
+        "lon": 28.616715
+      },
+      "camp_vizual_detinut": [
+        [
+          43.929573,
+          28.616482
+        ],
+        [
+          43.929573,
+          28.616948
+        ],
+        [
+          43.929909,
+          28.616948
+        ],
+        [
+          43.929909,
+          28.616482
+        ],
+        [
+          43.929573,
+          28.616482
+        ]
+      ],
+      "suprafata_detinuta_m2": 1400,
+      "persoane": 1965,
+      "densitate_m2": 1.404,
+      "distanta_echiv_m": 0.84,
+      "culoare": "galben",
+      "intensitate": 0.351,
+      "incredere": 0.89
+    },
+    {
+      "camera_id": "cam_011",
+      "tip_zona": "main_stage",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.930235,
+        "lon": 28.617401
+      },
+      "camp_vizual_detinut": [
+        [
+          43.930098,
+          28.617211
+        ],
+        [
+          43.930098,
+          28.617591
+        ],
+        [
+          43.930372,
+          28.617591
+        ],
+        [
+          43.930372,
+          28.617211
+        ],
+        [
+          43.930098,
+          28.617211
+        ]
+      ],
+      "suprafata_detinuta_m2": 930,
+      "persoane": 2963,
+      "densitate_m2": 3.186,
+      "distanta_echiv_m": 0.56,
+      "culoare": "portocaliu",
+      "intensitate": 0.797,
+      "incredere": 0.87
+    },
+    {
+      "camera_id": "cam_012",
+      "tip_zona": "main_stage",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.929741,
+        "lon": 28.618087
+      },
+      "camp_vizual_detinut": [
+        [
+          43.92958,
+          28.617863
+        ],
+        [
+          43.92958,
+          28.618311
+        ],
+        [
+          43.929902,
+          28.618311
+        ],
+        [
+          43.929902,
+          28.617863
+        ],
+        [
+          43.92958,
+          28.617863
+        ]
+      ],
+      "suprafata_detinuta_m2": 1290,
+      "persoane": 3902,
+      "densitate_m2": 3.025,
+      "distanta_echiv_m": 0.57,
+      "culoare": "portocaliu",
+      "intensitate": 0.756,
+      "incredere": 0.86
+    },
+    {
+      "camera_id": "cam_013",
+      "tip_zona": "main_stage",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.929247,
+        "lon": 28.618087
+      },
+      "camp_vizual_detinut": [
+        [
+          43.929108,
+          28.617894
+        ],
+        [
+          43.929108,
+          28.61828
+        ],
+        [
+          43.929386,
+          28.61828
+        ],
+        [
+          43.929386,
+          28.617894
+        ],
+        [
+          43.929108,
+          28.617894
+        ]
+      ],
+      "suprafata_detinuta_m2": 960,
+      "persoane": 2233,
+      "densitate_m2": 2.326,
+      "distanta_echiv_m": 0.66,
+      "culoare": "portocaliu",
+      "intensitate": 0.582,
+      "incredere": 0.89
+    },
+    {
+      "camera_id": "cam_014",
+      "tip_zona": "main_stage",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.930235,
+        "lon": 28.616715
+      },
+      "camp_vizual_detinut": [
+        [
+          43.930084,
+          28.616505
+        ],
+        [
+          43.930084,
+          28.616925
+        ],
+        [
+          43.930386,
+          28.616925
+        ],
+        [
+          43.930386,
+          28.616505
+        ],
+        [
+          43.930084,
+          28.616505
+        ]
+      ],
+      "suprafata_detinuta_m2": 1130,
+      "persoane": 3012,
+      "densitate_m2": 2.665,
+      "distanta_echiv_m": 0.61,
+      "culoare": "portocaliu",
+      "intensitate": 0.666,
+      "incredere": 0.83
+    },
+    {
+      "camera_id": "cam_015",
+      "tip_zona": "main_stage",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.930235,
+        "lon": 28.618087
+      },
+      "camp_vizual_detinut": [
+        [
+          43.930068,
+          28.617855
+        ],
+        [
+          43.930068,
+          28.61832
+        ],
+        [
+          43.930403,
+          28.61832
+        ],
+        [
+          43.930403,
+          28.617855
+        ],
+        [
+          43.930068,
+          28.617855
+        ]
+      ],
+      "suprafata_detinuta_m2": 1390,
+      "persoane": 2365,
+      "densitate_m2": 1.701,
+      "distanta_echiv_m": 0.77,
+      "culoare": "portocaliu",
+      "intensitate": 0.425,
+      "incredere": 0.86
+    },
+    {
+      "camera_id": "cam_016",
+      "tip_zona": "main_stage",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.929247,
+        "lon": 28.616715
+      },
+      "camp_vizual_detinut": [
+        [
+          43.929118,
+          28.616536
+        ],
+        [
+          43.929118,
+          28.616894
+        ],
+        [
+          43.929376,
+          28.616894
+        ],
+        [
+          43.929376,
+          28.616536
+        ],
+        [
+          43.929118,
+          28.616536
+        ]
+      ],
+      "suprafata_detinuta_m2": 820,
+      "persoane": 1255,
+      "densitate_m2": 1.53,
+      "distanta_echiv_m": 0.81,
+      "culoare": "galben",
+      "intensitate": 0.383,
+      "incredere": 0.82
+    },
+    {
+      "camera_id": "cam_017",
+      "tip_zona": "main_stage",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.929741,
+        "lon": 28.618773
+      },
+      "camp_vizual_detinut": [
+        [
+          43.929576,
+          28.618544
+        ],
+        [
+          43.929576,
+          28.619002
+        ],
+        [
+          43.929906,
+          28.619002
+        ],
+        [
+          43.929906,
+          28.618544
+        ],
+        [
+          43.929576,
+          28.618544
+        ]
+      ],
+      "suprafata_detinuta_m2": 1350,
+      "persoane": 2079,
+      "densitate_m2": 1.54,
+      "distanta_echiv_m": 0.81,
+      "culoare": "galben",
+      "intensitate": 0.385,
+      "incredere": 0.85
+    },
+    {
+      "camera_id": "cam_018",
+      "tip_zona": "main_stage",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.930729,
+        "lon": 28.617401
+      },
+      "camp_vizual_detinut": [
+        [
+          43.930592,
+          28.61721
+        ],
+        [
+          43.930592,
+          28.617592
+        ],
+        [
+          43.930867,
+          28.617592
+        ],
+        [
+          43.930867,
+          28.61721
+        ],
+        [
+          43.930592,
+          28.61721
+        ]
+      ],
+      "suprafata_detinuta_m2": 940,
+      "persoane": 1012,
+      "densitate_m2": 1.077,
+      "distanta_echiv_m": 0.96,
+      "culoare": "galben",
+      "intensitate": 0.269,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_019",
+      "tip_zona": "main_stage",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.929741,
+        "lon": 28.616029
+      },
+      "camp_vizual_detinut": [
+        [
+          43.929605,
+          28.61584
+        ],
+        [
+          43.929605,
+          28.616218
+        ],
+        [
+          43.929877,
+          28.616218
+        ],
+        [
+          43.929877,
+          28.61584
+        ],
+        [
+          43.929605,
+          28.61584
+        ]
+      ],
+      "suprafata_detinuta_m2": 920,
+      "persoane": 883,
+      "densitate_m2": 0.96,
+      "distanta_echiv_m": 1.02,
+      "culoare": "galben",
+      "intensitate": 0.24,
+      "incredere": 0.87
+    },
+    {
+      "camera_id": "cam_020",
+      "tip_zona": "main_stage",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.929247,
+        "lon": 28.618773
+      },
+      "camp_vizual_detinut": [
+        [
+          43.929113,
+          28.618587
+        ],
+        [
+          43.929113,
+          28.618959
+        ],
+        [
+          43.929381,
+          28.618959
+        ],
+        [
+          43.929381,
+          28.618587
+        ],
+        [
+          43.929113,
+          28.618587
+        ]
+      ],
+      "suprafata_detinuta_m2": 890,
+      "persoane": 850,
+      "densitate_m2": 0.955,
+      "distanta_echiv_m": 1.02,
+      "culoare": "galben",
+      "intensitate": 0.239,
+      "incredere": 0.9
+    },
+    {
+      "camera_id": "cam_021",
+      "tip_zona": "main_stage",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.930235,
+        "lon": 28.618773
+      },
+      "camp_vizual_detinut": [
+        [
+          43.930073,
+          28.618548
+        ],
+        [
+          43.930073,
+          28.618998
+        ],
+        [
+          43.930397,
+          28.618998
+        ],
+        [
+          43.930397,
+          28.618548
+        ],
+        [
+          43.930073,
+          28.618548
+        ]
+      ],
+      "suprafata_detinuta_m2": 1300,
+      "persoane": 1084,
+      "densitate_m2": 0.834,
+      "distanta_echiv_m": 1.1,
+      "culoare": "galben",
+      "intensitate": 0.208,
+      "incredere": 0.85
+    },
+    {
+      "camera_id": "cam_022",
+      "tip_zona": "main_stage",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.929247,
+        "lon": 28.616029
+      },
+      "camp_vizual_detinut": [
+        [
+          43.929097,
+          28.61582
+        ],
+        [
+          43.929097,
+          28.616238
+        ],
+        [
+          43.929397,
+          28.616238
+        ],
+        [
+          43.929397,
+          28.61582
+        ],
+        [
+          43.929097,
+          28.61582
+        ]
+      ],
+      "suprafata_detinuta_m2": 1120,
+      "persoane": 787,
+      "densitate_m2": 0.703,
+      "distanta_echiv_m": 1.19,
+      "culoare": "galben",
+      "intensitate": 0.176,
+      "incredere": 0.84
+    },
+    {
+      "camera_id": "cam_023",
+      "tip_zona": "main_stage",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.930235,
+        "lon": 28.616029
+      },
+      "camp_vizual_detinut": [
+        [
+          43.930083,
+          28.615818
+        ],
+        [
+          43.930083,
+          28.616241
+        ],
+        [
+          43.930387,
+          28.616241
+        ],
+        [
+          43.930387,
+          28.615818
+        ],
+        [
+          43.930083,
+          28.615818
+        ]
+      ],
+      "suprafata_detinuta_m2": 1150,
+      "persoane": 596,
+      "densitate_m2": 0.518,
+      "distanta_echiv_m": 1.39,
+      "culoare": "verde",
+      "intensitate": 0.13,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_024",
+      "tip_zona": "main_stage",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.930729,
+        "lon": 28.616715
+      },
+      "camp_vizual_detinut": [
+        [
+          43.930595,
+          28.616529
+        ],
+        [
+          43.930595,
+          28.616901
+        ],
+        [
+          43.930863,
+          28.616901
+        ],
+        [
+          43.930863,
+          28.616529
+        ],
+        [
+          43.930595,
+          28.616529
+        ]
+      ],
+      "suprafata_detinuta_m2": 890,
+      "persoane": 417,
+      "densitate_m2": 0.469,
+      "distanta_echiv_m": 1.46,
+      "culoare": "verde",
+      "intensitate": 0.117,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_025",
+      "tip_zona": "main_stage",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.930729,
+        "lon": 28.618087
+      },
+      "camp_vizual_detinut": [
+        [
+          43.930577,
+          28.617876
+        ],
+        [
+          43.930577,
+          28.618299
+        ],
+        [
+          43.930882,
+          28.618299
+        ],
+        [
+          43.930882,
+          28.617876
+        ],
+        [
+          43.930577,
+          28.617876
+        ]
+      ],
+      "suprafata_detinuta_m2": 1150,
+      "persoane": 498,
+      "densitate_m2": 0.433,
+      "distanta_echiv_m": 1.52,
+      "culoare": "verde",
+      "intensitate": 0.108,
+      "incredere": 0.89
+    },
+    {
+      "camera_id": "cam_026",
+      "tip_zona": "main_stage",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.930729,
+        "lon": 28.618773
+      },
+      "camp_vizual_detinut": [
+        [
+          43.930595,
+          28.618587
+        ],
+        [
+          43.930595,
+          28.618959
+        ],
+        [
+          43.930863,
+          28.618959
+        ],
+        [
+          43.930863,
+          28.618587
+        ],
+        [
+          43.930595,
+          28.618587
+        ]
+      ],
+      "suprafata_detinuta_m2": 890,
+      "persoane": 337,
+      "densitate_m2": 0.379,
+      "distanta_echiv_m": 1.63,
+      "culoare": "verde",
+      "intensitate": 0.095,
+      "incredere": 0.89
+    },
+    {
+      "camera_id": "cam_09",
+      "tip_zona": "arena",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.929741,
+        "lon": 28.622203
+      },
+      "camp_vizual_detinut": [
+        [
+          43.929631,
+          28.62205
+        ],
+        [
+          43.929631,
+          28.622356
+        ],
+        [
+          43.929851,
+          28.622356
+        ],
+        [
+          43.929851,
+          28.62205
+        ],
+        [
+          43.929631,
+          28.62205
+        ]
+      ],
+      "suprafata_detinuta_m2": 600,
+      "persoane": 2755,
+      "densitate_m2": 4.592,
+      "distanta_echiv_m": 0.47,
+      "culoare": "rosu",
+      "intensitate": 1,
+      "incredere": 0.81
+    },
+    {
+      "camera_id": "cam_027",
+      "tip_zona": "arena",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.929741,
+        "lon": 28.621517
+      },
+      "camp_vizual_detinut": [
+        [
+          43.929608,
+          28.621332
+        ],
+        [
+          43.929608,
+          28.621702
+        ],
+        [
+          43.929874,
+          28.621702
+        ],
+        [
+          43.929874,
+          28.621332
+        ],
+        [
+          43.929608,
+          28.621332
+        ]
+      ],
+      "suprafata_detinuta_m2": 880,
+      "persoane": 2890,
+      "densitate_m2": 3.284,
+      "distanta_echiv_m": 0.55,
+      "culoare": "portocaliu",
+      "intensitate": 0.821,
+      "incredere": 0.85
+    },
+    {
+      "camera_id": "cam_028",
+      "tip_zona": "arena",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.929247,
+        "lon": 28.622203
+      },
+      "camp_vizual_detinut": [
+        [
+          43.929117,
+          28.622022
+        ],
+        [
+          43.929117,
+          28.622384
+        ],
+        [
+          43.929377,
+          28.622384
+        ],
+        [
+          43.929377,
+          28.622022
+        ],
+        [
+          43.929117,
+          28.622022
+        ]
+      ],
+      "suprafata_detinuta_m2": 840,
+      "persoane": 2260,
+      "densitate_m2": 2.69,
+      "distanta_echiv_m": 0.61,
+      "culoare": "portocaliu",
+      "intensitate": 0.673,
+      "incredere": 0.85
+    },
+    {
+      "camera_id": "cam_029",
+      "tip_zona": "arena",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.930235,
+        "lon": 28.622203
+      },
+      "camp_vizual_detinut": [
+        [
+          43.930103,
+          28.622019
+        ],
+        [
+          43.930103,
+          28.622387
+        ],
+        [
+          43.930368,
+          28.622387
+        ],
+        [
+          43.930368,
+          28.622019
+        ],
+        [
+          43.930103,
+          28.622019
+        ]
+      ],
+      "suprafata_detinuta_m2": 870,
+      "persoane": 2180,
+      "densitate_m2": 2.506,
+      "distanta_echiv_m": 0.63,
+      "culoare": "portocaliu",
+      "intensitate": 0.626,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_030",
+      "tip_zona": "arena",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.929741,
+        "lon": 28.622889
+      },
+      "camp_vizual_detinut": [
+        [
+          43.929634,
+          28.62274
+        ],
+        [
+          43.929634,
+          28.623038
+        ],
+        [
+          43.929848,
+          28.623038
+        ],
+        [
+          43.929848,
+          28.62274
+        ],
+        [
+          43.929634,
+          28.62274
+        ]
+      ],
+      "suprafata_detinuta_m2": 570,
+      "persoane": 1147,
+      "densitate_m2": 2.012,
+      "distanta_echiv_m": 0.7,
+      "culoare": "portocaliu",
+      "intensitate": 0.503,
+      "incredere": 0.89
+    },
+    {
+      "camera_id": "cam_031",
+      "tip_zona": "arena",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.929247,
+        "lon": 28.622889
+      },
+      "camp_vizual_detinut": [
+        [
+          43.929116,
+          28.622707
+        ],
+        [
+          43.929116,
+          28.623071
+        ],
+        [
+          43.929378,
+          28.623071
+        ],
+        [
+          43.929378,
+          28.622707
+        ],
+        [
+          43.929116,
+          28.622707
+        ]
+      ],
+      "suprafata_detinuta_m2": 850,
+      "persoane": 1330,
+      "densitate_m2": 1.565,
+      "distanta_echiv_m": 0.8,
+      "culoare": "galben",
+      "intensitate": 0.391,
+      "incredere": 0.9
+    },
+    {
+      "camera_id": "cam_032",
+      "tip_zona": "arena",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.930235,
+        "lon": 28.622889
+      },
+      "camp_vizual_detinut": [
+        [
+          43.93012,
+          28.622729
+        ],
+        [
+          43.93012,
+          28.623049
+        ],
+        [
+          43.930351,
+          28.623049
+        ],
+        [
+          43.930351,
+          28.622729
+        ],
+        [
+          43.93012,
+          28.622729
+        ]
+      ],
+      "suprafata_detinuta_m2": 660,
+      "persoane": 737,
+      "densitate_m2": 1.117,
+      "distanta_echiv_m": 0.95,
+      "culoare": "galben",
+      "intensitate": 0.279,
+      "incredere": 0.9
+    },
+    {
+      "camera_id": "cam_033",
+      "tip_zona": "arena",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.929247,
+        "lon": 28.621517
+      },
+      "camp_vizual_detinut": [
+        [
+          43.92913,
+          28.621355
+        ],
+        [
+          43.92913,
+          28.62168
+        ],
+        [
+          43.929364,
+          28.62168
+        ],
+        [
+          43.929364,
+          28.621355
+        ],
+        [
+          43.92913,
+          28.621355
+        ]
+      ],
+      "suprafata_detinuta_m2": 680,
+      "persoane": 704,
+      "densitate_m2": 1.035,
+      "distanta_echiv_m": 0.98,
+      "culoare": "galben",
+      "intensitate": 0.259,
+      "incredere": 0.9
+    },
+    {
+      "camera_id": "cam_034",
+      "tip_zona": "arena",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.930235,
+        "lon": 28.621517
+      },
+      "camp_vizual_detinut": [
+        [
+          43.930134,
+          28.621376
+        ],
+        [
+          43.930134,
+          28.621658
+        ],
+        [
+          43.930337,
+          28.621658
+        ],
+        [
+          43.930337,
+          28.621376
+        ],
+        [
+          43.930134,
+          28.621376
+        ]
+      ],
+      "suprafata_detinuta_m2": 510,
+      "persoane": 462,
+      "densitate_m2": 0.906,
+      "distanta_echiv_m": 1.05,
+      "culoare": "galben",
+      "intensitate": 0.226,
+      "incredere": 0.85
+    },
+    {
+      "camera_id": "cam_10",
+      "tip_zona": "bar_arena",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.930729,
+        "lon": 28.623575
+      },
+      "camp_vizual_detinut": [
+        [
+          43.930651,
+          28.623467
+        ],
+        [
+          43.930651,
+          28.623683
+        ],
+        [
+          43.930807,
+          28.623683
+        ],
+        [
+          43.930807,
+          28.623467
+        ],
+        [
+          43.930651,
+          28.623467
+        ]
+      ],
+      "suprafata_detinuta_m2": 300,
+      "persoane": 749,
+      "densitate_m2": 2.497,
+      "distanta_echiv_m": 0.63,
+      "culoare": "portocaliu",
+      "intensitate": 0.624,
+      "incredere": 0.83
+    },
+    {
+      "camera_id": "cam_035",
+      "tip_zona": "bar_arena",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.931223,
+        "lon": 28.623575
+      },
+      "camp_vizual_detinut": [
+        [
+          43.931138,
+          28.623457
+        ],
+        [
+          43.931138,
+          28.623694
+        ],
+        [
+          43.931309,
+          28.623694
+        ],
+        [
+          43.931309,
+          28.623457
+        ],
+        [
+          43.931138,
+          28.623457
+        ]
+      ],
+      "suprafata_detinuta_m2": 360,
+      "persoane": 694,
+      "densitate_m2": 1.928,
+      "distanta_echiv_m": 0.72,
+      "culoare": "portocaliu",
+      "intensitate": 0.482,
+      "incredere": 0.83
+    },
+    {
+      "camera_id": "cam_036",
+      "tip_zona": "bar_arena",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.930729,
+        "lon": 28.624261
+      },
+      "camp_vizual_detinut": [
+        [
+          43.930654,
+          28.624157
+        ],
+        [
+          43.930654,
+          28.624366
+        ],
+        [
+          43.930804,
+          28.624366
+        ],
+        [
+          43.930804,
+          28.624157
+        ],
+        [
+          43.930654,
+          28.624157
+        ]
+      ],
+      "suprafata_detinuta_m2": 280,
+      "persoane": 436,
+      "densitate_m2": 1.557,
+      "distanta_echiv_m": 0.8,
+      "culoare": "galben",
+      "intensitate": 0.389,
+      "incredere": 0.89
+    },
+    {
+      "camera_id": "cam_037",
+      "tip_zona": "bar_arena",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.930235,
+        "lon": 28.623575
+      },
+      "camp_vizual_detinut": [
+        [
+          43.930155,
+          28.623464
+        ],
+        [
+          43.930155,
+          28.623687
+        ],
+        [
+          43.930316,
+          28.623687
+        ],
+        [
+          43.930316,
+          28.623464
+        ],
+        [
+          43.930155,
+          28.623464
+        ]
+      ],
+      "suprafata_detinuta_m2": 320,
+      "persoane": 400,
+      "densitate_m2": 1.25,
+      "distanta_echiv_m": 0.89,
+      "culoare": "galben",
+      "intensitate": 0.312,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_038",
+      "tip_zona": "bar_arena",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.930729,
+        "lon": 28.622889
+      },
+      "camp_vizual_detinut": [
+        [
+          43.930636,
+          28.62276
+        ],
+        [
+          43.930636,
+          28.623019
+        ],
+        [
+          43.930822,
+          28.623019
+        ],
+        [
+          43.930822,
+          28.62276
+        ],
+        [
+          43.930636,
+          28.62276
+        ]
+      ],
+      "suprafata_detinuta_m2": 430,
+      "persoane": 397,
+      "densitate_m2": 0.923,
+      "distanta_echiv_m": 1.04,
+      "culoare": "galben",
+      "intensitate": 0.231,
+      "incredere": 0.87
+    },
+    {
+      "camera_id": "cam_039",
+      "tip_zona": "bar_arena",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.931223,
+        "lon": 28.622889
+      },
+      "camp_vizual_detinut": [
+        [
+          43.931155,
+          28.622795
+        ],
+        [
+          43.931155,
+          28.622984
+        ],
+        [
+          43.931291,
+          28.622984
+        ],
+        [
+          43.931291,
+          28.622795
+        ],
+        [
+          43.931155,
+          28.622795
+        ]
+      ],
+      "suprafata_detinuta_m2": 230,
+      "persoane": 196,
+      "densitate_m2": 0.852,
+      "distanta_echiv_m": 1.08,
+      "culoare": "galben",
+      "intensitate": 0.213,
+      "incredere": 0.89
+    },
+    {
+      "camera_id": "cam_08",
+      "tip_zona": "toalete",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.930729,
+        "lon": 28.620145
+      },
+      "camp_vizual_detinut": [
+        [
+          43.930658,
+          28.620047
+        ],
+        [
+          43.930658,
+          28.620244
+        ],
+        [
+          43.9308,
+          28.620244
+        ],
+        [
+          43.9308,
+          28.620047
+        ],
+        [
+          43.930658,
+          28.620047
+        ]
+      ],
+      "suprafata_detinuta_m2": 250,
+      "persoane": 242,
+      "densitate_m2": 0.968,
+      "distanta_echiv_m": 1.02,
+      "culoare": "galben",
+      "intensitate": 0.242,
+      "incredere": 0.9
+    },
+    {
+      "camera_id": "cam_040",
+      "tip_zona": "toalete",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.930235,
+        "lon": 28.620145
+      },
+      "camp_vizual_detinut": [
+        [
+          43.930163,
+          28.620045
+        ],
+        [
+          43.930163,
+          28.620246
+        ],
+        [
+          43.930308,
+          28.620246
+        ],
+        [
+          43.930308,
+          28.620045
+        ],
+        [
+          43.930163,
+          28.620045
+        ]
+      ],
+      "suprafata_detinuta_m2": 260,
+      "persoane": 326,
+      "densitate_m2": 1.254,
+      "distanta_echiv_m": 0.89,
+      "culoare": "galben",
+      "intensitate": 0.313,
+      "incredere": 0.87
+    },
+    {
+      "camera_id": "cam_041",
+      "tip_zona": "toalete",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.931223,
+        "lon": 28.620145
+      },
+      "camp_vizual_detinut": [
+        [
+          43.931165,
+          28.620064
+        ],
+        [
+          43.931165,
+          28.620226
+        ],
+        [
+          43.931282,
+          28.620226
+        ],
+        [
+          43.931282,
+          28.620064
+        ],
+        [
+          43.931165,
+          28.620064
+        ]
+      ],
+      "suprafata_detinuta_m2": 170,
+      "persoane": 164,
+      "densitate_m2": 0.965,
+      "distanta_echiv_m": 1.02,
+      "culoare": "galben",
+      "intensitate": 0.241,
+      "incredere": 0.85
+    },
+    {
+      "camera_id": "cam_042",
+      "tip_zona": "toalete",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.930729,
+        "lon": 28.619459
+      },
+      "camp_vizual_detinut": [
+        [
+          43.930653,
+          28.619353
+        ],
+        [
+          43.930653,
+          28.619565
+        ],
+        [
+          43.930806,
+          28.619565
+        ],
+        [
+          43.930806,
+          28.619353
+        ],
+        [
+          43.930653,
+          28.619353
+        ]
+      ],
+      "suprafata_detinuta_m2": 290,
+      "persoane": 262,
+      "densitate_m2": 0.903,
+      "distanta_echiv_m": 1.05,
+      "culoare": "galben",
+      "intensitate": 0.226,
+      "incredere": 0.9
+    },
+    {
+      "camera_id": "cam_043",
+      "tip_zona": "toalete",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.930729,
+        "lon": 28.620831
+      },
+      "camp_vizual_detinut": [
+        [
+          43.930653,
+          28.620725
+        ],
+        [
+          43.930653,
+          28.620937
+        ],
+        [
+          43.930806,
+          28.620937
+        ],
+        [
+          43.930806,
+          28.620725
+        ],
+        [
+          43.930653,
+          28.620725
+        ]
+      ],
+      "suprafata_detinuta_m2": 290,
+      "persoane": 259,
+      "densitate_m2": 0.893,
+      "distanta_echiv_m": 1.06,
+      "culoare": "galben",
+      "intensitate": 0.223,
+      "incredere": 0.9
+    },
+    {
+      "camera_id": "cam_044",
+      "tip_zona": "toalete",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.930235,
+        "lon": 28.619459
+      },
+      "camp_vizual_detinut": [
+        [
+          43.930169,
+          28.619367
+        ],
+        [
+          43.930169,
+          28.619552
+        ],
+        [
+          43.930302,
+          28.619552
+        ],
+        [
+          43.930302,
+          28.619367
+        ],
+        [
+          43.930169,
+          28.619367
+        ]
+      ],
+      "suprafata_detinuta_m2": 220,
+      "persoane": 172,
+      "densitate_m2": 0.782,
+      "distanta_echiv_m": 1.13,
+      "culoare": "galben",
+      "intensitate": 0.195,
+      "incredere": 0.87
+    },
+    {
+      "camera_id": "cam_045",
+      "tip_zona": "toalete",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.930235,
+        "lon": 28.620831
+      },
+      "camp_vizual_detinut": [
+        [
+          43.93017,
+          28.620741
+        ],
+        [
+          43.93017,
+          28.620922
+        ],
+        [
+          43.9303,
+          28.620922
+        ],
+        [
+          43.9303,
+          28.620741
+        ],
+        [
+          43.93017,
+          28.620741
+        ]
+      ],
+      "suprafata_detinuta_m2": 210,
+      "persoane": 138,
+      "densitate_m2": 0.657,
+      "distanta_echiv_m": 1.23,
+      "culoare": "verde",
+      "intensitate": 0.164,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_046",
+      "tip_zona": "toalete",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.931223,
+        "lon": 28.619459
+      },
+      "camp_vizual_detinut": [
+        [
+          43.931167,
+          28.61938
+        ],
+        [
+          43.931167,
+          28.619538
+        ],
+        [
+          43.93128,
+          28.619538
+        ],
+        [
+          43.93128,
+          28.61938
+        ],
+        [
+          43.931167,
+          28.61938
+        ]
+      ],
+      "suprafata_detinuta_m2": 160,
+      "persoane": 99,
+      "densitate_m2": 0.619,
+      "distanta_echiv_m": 1.27,
+      "culoare": "verde",
+      "intensitate": 0.155,
+      "incredere": 0.87
+    },
+    {
+      "camera_id": "cam_047",
+      "tip_zona": "toalete",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.931223,
+        "lon": 28.620831
+      },
+      "camp_vizual_detinut": [
+        [
+          43.931163,
+          28.620747
+        ],
+        [
+          43.931163,
+          28.620915
+        ],
+        [
+          43.931284,
+          28.620915
+        ],
+        [
+          43.931284,
+          28.620747
+        ],
+        [
+          43.931163,
+          28.620747
+        ]
+      ],
+      "suprafata_detinuta_m2": 180,
+      "persoane": 112,
+      "densitate_m2": 0.622,
+      "distanta_echiv_m": 1.27,
+      "culoare": "verde",
+      "intensitate": 0.156,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_048",
+      "tip_zona": "bar_main",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.931223,
+        "lon": 28.616715
+      },
+      "camp_vizual_detinut": [
+        [
+          43.931139,
+          28.616598
+        ],
+        [
+          43.931139,
+          28.616832
+        ],
+        [
+          43.931307,
+          28.616832
+        ],
+        [
+          43.931307,
+          28.616598
+        ],
+        [
+          43.931139,
+          28.616598
+        ]
+      ],
+      "suprafata_detinuta_m2": 350,
+      "persoane": 535,
+      "densitate_m2": 1.529,
+      "distanta_echiv_m": 0.81,
+      "culoare": "galben",
+      "intensitate": 0.382,
+      "incredere": 0.89
+    },
+    {
+      "camera_id": "cam_049",
+      "tip_zona": "bar_main",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.931223,
+        "lon": 28.616029
+      },
+      "camp_vizual_detinut": [
+        [
+          43.931152,
+          28.61593
+        ],
+        [
+          43.931152,
+          28.616128
+        ],
+        [
+          43.931294,
+          28.616128
+        ],
+        [
+          43.931294,
+          28.61593
+        ],
+        [
+          43.931152,
+          28.61593
+        ]
+      ],
+      "suprafata_detinuta_m2": 250,
+      "persoane": 257,
+      "densitate_m2": 1.028,
+      "distanta_echiv_m": 0.99,
+      "culoare": "galben",
+      "intensitate": 0.257,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_050",
+      "tip_zona": "bar_main",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.931223,
+        "lon": 28.617401
+      },
+      "camp_vizual_detinut": [
+        [
+          43.931132,
+          28.617275
+        ],
+        [
+          43.931132,
+          28.617527
+        ],
+        [
+          43.931314,
+          28.617527
+        ],
+        [
+          43.931314,
+          28.617275
+        ],
+        [
+          43.931132,
+          28.617275
+        ]
+      ],
+      "suprafata_detinuta_m2": 410,
+      "persoane": 376,
+      "densitate_m2": 0.917,
+      "distanta_echiv_m": 1.04,
+      "culoare": "galben",
+      "intensitate": 0.229,
+      "incredere": 0.86
+    },
+    {
+      "camera_id": "cam_051",
+      "tip_zona": "bar_main",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.931717,
+        "lon": 28.616715
+      },
+      "camp_vizual_detinut": [
+        [
+          43.931635,
+          28.6166
+        ],
+        [
+          43.931635,
+          28.61683
+        ],
+        [
+          43.9318,
+          28.61683
+        ],
+        [
+          43.9318,
+          28.6166
+        ],
+        [
+          43.931635,
+          28.6166
+        ]
+      ],
+      "suprafata_detinuta_m2": 340,
+      "persoane": 253,
+      "densitate_m2": 0.744,
+      "distanta_echiv_m": 1.16,
+      "culoare": "galben",
+      "intensitate": 0.186,
+      "incredere": 0.85
+    },
+    {
+      "camera_id": "cam_052",
+      "tip_zona": "bar_main",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.930729,
+        "lon": 28.616029
+      },
+      "camp_vizual_detinut": [
+        [
+          43.93065,
+          28.615919
+        ],
+        [
+          43.93065,
+          28.616139
+        ],
+        [
+          43.930808,
+          28.616139
+        ],
+        [
+          43.930808,
+          28.615919
+        ],
+        [
+          43.93065,
+          28.615919
+        ]
+      ],
+      "suprafata_detinuta_m2": 310,
+      "persoane": 207,
+      "densitate_m2": 0.668,
+      "distanta_echiv_m": 1.22,
+      "culoare": "verde",
+      "intensitate": 0.167,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_053",
+      "tip_zona": "bar_main",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.931717,
+        "lon": 28.616029
+      },
+      "camp_vizual_detinut": [
+        [
+          43.931652,
+          28.615939
+        ],
+        [
+          43.931652,
+          28.616119
+        ],
+        [
+          43.931782,
+          28.616119
+        ],
+        [
+          43.931782,
+          28.615939
+        ],
+        [
+          43.931652,
+          28.615939
+        ]
+      ],
+      "suprafata_detinuta_m2": 210,
+      "persoane": 133,
+      "densitate_m2": 0.633,
+      "distanta_echiv_m": 1.26,
+      "culoare": "verde",
+      "intensitate": 0.158,
+      "incredere": 0.87
+    },
+    {
+      "camera_id": "cam_06",
+      "tip_zona": "promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.931717,
+        "lon": 28.619459
+      },
+      "camp_vizual_detinut": [
+        [
+          43.931565,
+          28.619248
+        ],
+        [
+          43.931565,
+          28.619671
+        ],
+        [
+          43.93187,
+          28.619671
+        ],
+        [
+          43.93187,
+          28.619248
+        ],
+        [
+          43.931565,
+          28.619248
+        ]
+      ],
+      "suprafata_detinuta_m2": 1150,
+      "persoane": 348,
+      "densitate_m2": 0.303,
+      "distanta_echiv_m": 1.82,
+      "culoare": "verde",
+      "intensitate": 0.076,
+      "incredere": 0.86
+    },
+    {
+      "camera_id": "cam_054",
+      "tip_zona": "promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.931717,
+        "lon": 28.618773
+      },
+      "camp_vizual_detinut": [
+        [
+          43.931585,
+          28.618589
+        ],
+        [
+          43.931585,
+          28.618957
+        ],
+        [
+          43.93185,
+          28.618957
+        ],
+        [
+          43.93185,
+          28.618589
+        ],
+        [
+          43.931585,
+          28.618589
+        ]
+      ],
+      "suprafata_detinuta_m2": 870,
+      "persoane": 724,
+      "densitate_m2": 0.832,
+      "distanta_echiv_m": 1.1,
+      "culoare": "galben",
+      "intensitate": 0.208,
+      "incredere": 0.9
+    },
+    {
+      "camera_id": "cam_055",
+      "tip_zona": "promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932211,
+        "lon": 28.619459
+      },
+      "camp_vizual_detinut": [
+        [
+          43.932058,
+          28.619247
+        ],
+        [
+          43.932058,
+          28.619672
+        ],
+        [
+          43.932364,
+          28.619672
+        ],
+        [
+          43.932364,
+          28.619247
+        ],
+        [
+          43.932058,
+          28.619247
+        ]
+      ],
+      "suprafata_detinuta_m2": 1160,
+      "persoane": 756,
+      "densitate_m2": 0.652,
+      "distanta_echiv_m": 1.24,
+      "culoare": "verde",
+      "intensitate": 0.163,
+      "incredere": 0.89
+    },
+    {
+      "camera_id": "cam_056",
+      "tip_zona": "promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.931717,
+        "lon": 28.620145
+      },
+      "camp_vizual_detinut": [
+        [
+          43.93159,
+          28.619968
+        ],
+        [
+          43.93159,
+          28.620323
+        ],
+        [
+          43.931845,
+          28.620323
+        ],
+        [
+          43.931845,
+          28.619968
+        ],
+        [
+          43.93159,
+          28.619968
+        ]
+      ],
+      "suprafata_detinuta_m2": 810,
+      "persoane": 416,
+      "densitate_m2": 0.514,
+      "distanta_echiv_m": 1.4,
+      "culoare": "verde",
+      "intensitate": 0.128,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_057",
+      "tip_zona": "promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.931223,
+        "lon": 28.618773
+      },
+      "camp_vizual_detinut": [
+        [
+          43.931068,
+          28.618558
+        ],
+        [
+          43.931068,
+          28.618988
+        ],
+        [
+          43.931378,
+          28.618988
+        ],
+        [
+          43.931378,
+          28.618558
+        ],
+        [
+          43.931068,
+          28.618558
+        ]
+      ],
+      "suprafata_detinuta_m2": 1190,
+      "persoane": 554,
+      "densitate_m2": 0.466,
+      "distanta_echiv_m": 1.47,
+      "culoare": "verde",
+      "intensitate": 0.116,
+      "incredere": 0.87
+    },
+    {
+      "camera_id": "cam_058",
+      "tip_zona": "promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932211,
+        "lon": 28.618773
+      },
+      "camp_vizual_detinut": [
+        [
+          43.932051,
+          28.618551
+        ],
+        [
+          43.932051,
+          28.618995
+        ],
+        [
+          43.932372,
+          28.618995
+        ],
+        [
+          43.932372,
+          28.618551
+        ],
+        [
+          43.932051,
+          28.618551
+        ]
+      ],
+      "suprafata_detinuta_m2": 1270,
+      "persoane": 501,
+      "densitate_m2": 0.394,
+      "distanta_echiv_m": 1.59,
+      "culoare": "verde",
+      "intensitate": 0.099,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_059",
+      "tip_zona": "promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932211,
+        "lon": 28.620145
+      },
+      "camp_vizual_detinut": [
+        [
+          43.932058,
+          28.619932
+        ],
+        [
+          43.932058,
+          28.620358
+        ],
+        [
+          43.932365,
+          28.620358
+        ],
+        [
+          43.932365,
+          28.619932
+        ],
+        [
+          43.932058,
+          28.619932
+        ]
+      ],
+      "suprafata_detinuta_m2": 1170,
+      "persoane": 557,
+      "densitate_m2": 0.476,
+      "distanta_echiv_m": 1.45,
+      "culoare": "verde",
+      "intensitate": 0.119,
+      "incredere": 0.85
+    },
+    {
+      "camera_id": "cam_060",
+      "tip_zona": "promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.931717,
+        "lon": 28.618087
+      },
+      "camp_vizual_detinut": [
+        [
+          43.93158,
+          28.617897
+        ],
+        [
+          43.93158,
+          28.618277
+        ],
+        [
+          43.931854,
+          28.618277
+        ],
+        [
+          43.931854,
+          28.617897
+        ],
+        [
+          43.93158,
+          28.617897
+        ]
+      ],
+      "suprafata_detinuta_m2": 930,
+      "persoane": 326,
+      "densitate_m2": 0.351,
+      "distanta_echiv_m": 1.69,
+      "culoare": "verde",
+      "intensitate": 0.088,
+      "incredere": 0.87
+    },
+    {
+      "camera_id": "cam_061",
+      "tip_zona": "promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.931717,
+        "lon": 28.620831
+      },
+      "camp_vizual_detinut": [
+        [
+          43.931545,
+          28.620592
+        ],
+        [
+          43.931545,
+          28.62107
+        ],
+        [
+          43.93189,
+          28.62107
+        ],
+        [
+          43.93189,
+          28.620592
+        ],
+        [
+          43.931545,
+          28.620592
+        ]
+      ],
+      "suprafata_detinuta_m2": 1470,
+      "persoane": 489,
+      "densitate_m2": 0.333,
+      "distanta_echiv_m": 1.73,
+      "culoare": "verde",
+      "intensitate": 0.083,
+      "incredere": 0.85
+    },
+    {
+      "camera_id": "cam_062",
+      "tip_zona": "promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932706,
+        "lon": 28.619459
+      },
+      "camp_vizual_detinut": [
+        [
+          43.932562,
+          28.61926
+        ],
+        [
+          43.932562,
+          28.619658
+        ],
+        [
+          43.932849,
+          28.619658
+        ],
+        [
+          43.932849,
+          28.61926
+        ],
+        [
+          43.932562,
+          28.61926
+        ]
+      ],
+      "suprafata_detinuta_m2": 1020,
+      "persoane": 275,
+      "densitate_m2": 0.27,
+      "distanta_echiv_m": 1.93,
+      "culoare": "verde",
+      "intensitate": 0.067,
+      "incredere": 0.87
+    },
+    {
+      "camera_id": "cam_063",
+      "tip_zona": "promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932706,
+        "lon": 28.618773
+      },
+      "camp_vizual_detinut": [
+        [
+          43.932563,
+          28.618575
+        ],
+        [
+          43.932563,
+          28.618971
+        ],
+        [
+          43.932848,
+          28.618971
+        ],
+        [
+          43.932848,
+          28.618575
+        ],
+        [
+          43.932563,
+          28.618575
+        ]
+      ],
+      "suprafata_detinuta_m2": 1010,
+      "persoane": 298,
+      "densitate_m2": 0.295,
+      "distanta_echiv_m": 1.84,
+      "culoare": "verde",
+      "intensitate": 0.074,
+      "incredere": 0.9
+    },
+    {
+      "camera_id": "cam_064",
+      "tip_zona": "promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932706,
+        "lon": 28.620145
+      },
+      "camp_vizual_detinut": [
+        [
+          43.932542,
+          28.619918
+        ],
+        [
+          43.932542,
+          28.620373
+        ],
+        [
+          43.932869,
+          28.620373
+        ],
+        [
+          43.932869,
+          28.619918
+        ],
+        [
+          43.932542,
+          28.619918
+        ]
+      ],
+      "suprafata_detinuta_m2": 1330,
+      "persoane": 300,
+      "densitate_m2": 0.226,
+      "distanta_echiv_m": 2.11,
+      "culoare": "lime",
+      "intensitate": 0.056,
+      "incredere": 0.85
+    },
+    {
+      "camera_id": "cam_065",
+      "tip_zona": "promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.931223,
+        "lon": 28.618087
+      },
+      "camp_vizual_detinut": [
+        [
+          43.931065,
+          28.617867
+        ],
+        [
+          43.931065,
+          28.618307
+        ],
+        [
+          43.931381,
+          28.618307
+        ],
+        [
+          43.931381,
+          28.617867
+        ],
+        [
+          43.931065,
+          28.617867
+        ]
+      ],
+      "suprafata_detinuta_m2": 1240,
+      "persoane": 218,
+      "densitate_m2": 0.176,
+      "distanta_echiv_m": 2.38,
+      "culoare": "lime",
+      "intensitate": 0.044,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_066",
+      "tip_zona": "promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932211,
+        "lon": 28.618087
+      },
+      "camp_vizual_detinut": [
+        [
+          43.932053,
+          28.617867
+        ],
+        [
+          43.932053,
+          28.618307
+        ],
+        [
+          43.93237,
+          28.618307
+        ],
+        [
+          43.93237,
+          28.617867
+        ],
+        [
+          43.932053,
+          28.617867
+        ]
+      ],
+      "suprafata_detinuta_m2": 1240,
+      "persoane": 222,
+      "densitate_m2": 0.179,
+      "distanta_echiv_m": 2.36,
+      "culoare": "lime",
+      "intensitate": 0.045,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_067",
+      "tip_zona": "promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932211,
+        "lon": 28.620831
+      },
+      "camp_vizual_detinut": [
+        [
+          43.93205,
+          28.620606
+        ],
+        [
+          43.93205,
+          28.621056
+        ],
+        [
+          43.932373,
+          28.621056
+        ],
+        [
+          43.932373,
+          28.620606
+        ],
+        [
+          43.93205,
+          28.620606
+        ]
+      ],
+      "suprafata_detinuta_m2": 1300,
+      "persoane": 198,
+      "densitate_m2": 0.152,
+      "distanta_echiv_m": 2.56,
+      "culoare": "lime",
+      "intensitate": 0.038,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_068",
+      "tip_zona": "promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932706,
+        "lon": 28.618087
+      },
+      "camp_vizual_detinut": [
+        [
+          43.932578,
+          28.61791
+        ],
+        [
+          43.932578,
+          28.618265
+        ],
+        [
+          43.932833,
+          28.618265
+        ],
+        [
+          43.932833,
+          28.61791
+        ],
+        [
+          43.932578,
+          28.61791
+        ]
+      ],
+      "suprafata_detinuta_m2": 810,
+      "persoane": 85,
+      "densitate_m2": 0.105,
+      "distanta_echiv_m": 3.09,
+      "culoare": "lime",
+      "intensitate": 0.026,
+      "incredere": 0.86
+    },
+    {
+      "camera_id": "cam_069",
+      "tip_zona": "promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932706,
+        "lon": 28.620831
+      },
+      "camp_vizual_detinut": [
+        [
+          43.932534,
+          28.620593
+        ],
+        [
+          43.932534,
+          28.621069
+        ],
+        [
+          43.932877,
+          28.621069
+        ],
+        [
+          43.932877,
+          28.620593
+        ],
+        [
+          43.932534,
+          28.620593
+        ]
+      ],
+      "suprafata_detinuta_m2": 1460,
+      "persoane": 122,
+      "densitate_m2": 0.084,
+      "distanta_echiv_m": 3.46,
+      "culoare": "lime",
+      "intensitate": 0.021,
+      "incredere": 0.86
+    },
+    {
+      "camera_id": "cam_070",
+      "tip_zona": "promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.931717,
+        "lon": 28.621517
+      },
+      "camp_vizual_detinut": [
+        [
+          43.931558,
+          28.621296
+        ],
+        [
+          43.931558,
+          28.621739
+        ],
+        [
+          43.931877,
+          28.621739
+        ],
+        [
+          43.931877,
+          28.621296
+        ],
+        [
+          43.931558,
+          28.621296
+        ]
+      ],
+      "suprafata_detinuta_m2": 1260,
+      "persoane": 87,
+      "densitate_m2": 0.069,
+      "distanta_echiv_m": 3.81,
+      "culoare": "lime",
+      "intensitate": 0.017,
+      "incredere": 0.9
+    },
+    {
+      "camera_id": "cam_071",
+      "tip_zona": "promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.931717,
+        "lon": 28.617401
+      },
+      "camp_vizual_detinut": [
+        [
+          43.931558,
+          28.61718
+        ],
+        [
+          43.931558,
+          28.617622
+        ],
+        [
+          43.931877,
+          28.617622
+        ],
+        [
+          43.931877,
+          28.61718
+        ],
+        [
+          43.931558,
+          28.61718
+        ]
+      ],
+      "suprafata_detinuta_m2": 1260,
+      "persoane": 77,
+      "densitate_m2": 0.061,
+      "distanta_echiv_m": 4.05,
+      "culoare": "lime",
+      "intensitate": 0.015,
+      "incredere": 0.83
+    },
+    {
+      "camera_id": "cam_072",
+      "tip_zona": "promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.9332,
+        "lon": 28.619459
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933046,
+          28.619246
+        ],
+        [
+          43.933046,
+          28.619672
+        ],
+        [
+          43.933353,
+          28.619672
+        ],
+        [
+          43.933353,
+          28.619246
+        ],
+        [
+          43.933046,
+          28.619246
+        ]
+      ],
+      "suprafata_detinuta_m2": 1170,
+      "persoane": 59,
+      "densitate_m2": 0.05,
+      "distanta_echiv_m": 4.45,
+      "culoare": "lime",
+      "intensitate": 0.013,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_073",
+      "tip_zona": "promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932211,
+        "lon": 28.617401
+      },
+      "camp_vizual_detinut": [
+        [
+          43.932061,
+          28.617192
+        ],
+        [
+          43.932061,
+          28.61761
+        ],
+        [
+          43.932362,
+          28.61761
+        ],
+        [
+          43.932362,
+          28.617192
+        ],
+        [
+          43.932061,
+          28.617192
+        ]
+      ],
+      "suprafata_detinuta_m2": 1120,
+      "persoane": 59,
+      "densitate_m2": 0.053,
+      "distanta_echiv_m": 4.36,
+      "culoare": "lime",
+      "intensitate": 0.013,
+      "incredere": 0.86
+    },
+    {
+      "camera_id": "cam_074",
+      "tip_zona": "scena_promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932211,
+        "lon": 28.621517
+      },
+      "camp_vizual_detinut": [
+        [
+          43.932092,
+          28.621351
+        ],
+        [
+          43.932092,
+          28.621683
+        ],
+        [
+          43.932331,
+          28.621683
+        ],
+        [
+          43.932331,
+          28.621351
+        ],
+        [
+          43.932092,
+          28.621351
+        ]
+      ],
+      "suprafata_detinuta_m2": 710,
+      "persoane": 198,
+      "densitate_m2": 0.279,
+      "distanta_echiv_m": 1.89,
+      "culoare": "verde",
+      "intensitate": 0.07,
+      "incredere": 0.9
+    },
+    {
+      "camera_id": "cam_075",
+      "tip_zona": "scena_promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932211,
+        "lon": 28.622203
+      },
+      "camp_vizual_detinut": [
+        [
+          43.932097,
+          28.622044
+        ],
+        [
+          43.932097,
+          28.622362
+        ],
+        [
+          43.932326,
+          28.622362
+        ],
+        [
+          43.932326,
+          28.622044
+        ],
+        [
+          43.932097,
+          28.622044
+        ]
+      ],
+      "suprafata_detinuta_m2": 650,
+      "persoane": 108,
+      "densitate_m2": 0.166,
+      "distanta_echiv_m": 2.45,
+      "culoare": "lime",
+      "intensitate": 0.042,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_076",
+      "tip_zona": "scena_promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932706,
+        "lon": 28.621517
+      },
+      "camp_vizual_detinut": [
+        [
+          43.932587,
+          28.621352
+        ],
+        [
+          43.932587,
+          28.621682
+        ],
+        [
+          43.932824,
+          28.621682
+        ],
+        [
+          43.932824,
+          28.621352
+        ],
+        [
+          43.932587,
+          28.621352
+        ]
+      ],
+      "suprafata_detinuta_m2": 700,
+      "persoane": 93,
+      "densitate_m2": 0.133,
+      "distanta_echiv_m": 2.74,
+      "culoare": "lime",
+      "intensitate": 0.033,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_077",
+      "tip_zona": "scena_promenada",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.931717,
+        "lon": 28.622203
+      },
+      "camp_vizual_detinut": [
+        [
+          43.931601,
+          28.622042
+        ],
+        [
+          43.931601,
+          28.622365
+        ],
+        [
+          43.931834,
+          28.622365
+        ],
+        [
+          43.931834,
+          28.622042
+        ],
+        [
+          43.931601,
+          28.622042
+        ]
+      ],
+      "suprafata_detinuta_m2": 670,
+      "persoane": 72,
+      "densitate_m2": 0.107,
+      "distanta_echiv_m": 3.05,
+      "culoare": "lime",
+      "intensitate": 0.027,
+      "incredere": 0.9
+    },
+    {
+      "camera_id": "cam_04",
+      "tip_zona": "food_court",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932706,
+        "lon": 28.617401
+      },
+      "camp_vizual_detinut": [
+        [
+          43.932557,
+          28.617194
+        ],
+        [
+          43.932557,
+          28.617608
+        ],
+        [
+          43.932855,
+          28.617608
+        ],
+        [
+          43.932855,
+          28.617194
+        ],
+        [
+          43.932557,
+          28.617194
+        ]
+      ],
+      "suprafata_detinuta_m2": 1100,
+      "persoane": 571,
+      "densitate_m2": 0.519,
+      "distanta_echiv_m": 1.39,
+      "culoare": "verde",
+      "intensitate": 0.13,
+      "incredere": 0.86
+    },
+    {
+      "camera_id": "cam_078",
+      "tip_zona": "food_court",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932211,
+        "lon": 28.616715
+      },
+      "camp_vizual_detinut": [
+        [
+          43.932074,
+          28.616525
+        ],
+        [
+          43.932074,
+          28.616905
+        ],
+        [
+          43.932348,
+          28.616905
+        ],
+        [
+          43.932348,
+          28.616525
+        ],
+        [
+          43.932074,
+          28.616525
+        ]
+      ],
+      "suprafata_detinuta_m2": 930,
+      "persoane": 562,
+      "densitate_m2": 0.604,
+      "distanta_echiv_m": 1.29,
+      "culoare": "verde",
+      "intensitate": 0.151,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_079",
+      "tip_zona": "food_court",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.9332,
+        "lon": 28.618087
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933047,
+          28.617875
+        ],
+        [
+          43.933047,
+          28.6183
+        ],
+        [
+          43.933353,
+          28.6183
+        ],
+        [
+          43.933353,
+          28.617875
+        ],
+        [
+          43.933047,
+          28.617875
+        ]
+      ],
+      "suprafata_detinuta_m2": 1160,
+      "persoane": 472,
+      "densitate_m2": 0.407,
+      "distanta_echiv_m": 1.57,
+      "culoare": "verde",
+      "intensitate": 0.102,
+      "incredere": 0.9
+    },
+    {
+      "camera_id": "cam_080",
+      "tip_zona": "food_court",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.9332,
+        "lon": 28.617401
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933044,
+          28.617185
+        ],
+        [
+          43.933044,
+          28.617617
+        ],
+        [
+          43.933355,
+          28.617617
+        ],
+        [
+          43.933355,
+          28.617185
+        ],
+        [
+          43.933044,
+          28.617185
+        ]
+      ],
+      "suprafata_detinuta_m2": 1200,
+      "persoane": 419,
+      "densitate_m2": 0.349,
+      "distanta_echiv_m": 1.69,
+      "culoare": "verde",
+      "intensitate": 0.087,
+      "incredere": 0.89
+    },
+    {
+      "camera_id": "cam_081",
+      "tip_zona": "food_court",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932706,
+        "lon": 28.616715
+      },
+      "camp_vizual_detinut": [
+        [
+          43.932551,
+          28.6165
+        ],
+        [
+          43.932551,
+          28.61693
+        ],
+        [
+          43.93286,
+          28.61693
+        ],
+        [
+          43.93286,
+          28.6165
+        ],
+        [
+          43.932551,
+          28.6165
+        ]
+      ],
+      "suprafata_detinuta_m2": 1190,
+      "persoane": 356,
+      "densitate_m2": 0.299,
+      "distanta_echiv_m": 1.83,
+      "culoare": "verde",
+      "intensitate": 0.075,
+      "incredere": 0.85
+    },
+    {
+      "camera_id": "cam_082",
+      "tip_zona": "food_court",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.9332,
+        "lon": 28.618773
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933043,
+          28.618556
+        ],
+        [
+          43.933043,
+          28.61899
+        ],
+        [
+          43.933356,
+          28.61899
+        ],
+        [
+          43.933356,
+          28.618556
+        ],
+        [
+          43.933043,
+          28.618556
+        ]
+      ],
+      "suprafata_detinuta_m2": 1210,
+      "persoane": 379,
+      "densitate_m2": 0.313,
+      "distanta_echiv_m": 1.79,
+      "culoare": "verde",
+      "intensitate": 0.078,
+      "incredere": 0.85
+    },
+    {
+      "camera_id": "cam_083",
+      "tip_zona": "vip",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.931717,
+        "lon": 28.622889
+      },
+      "camp_vizual_detinut": [
+        [
+          43.931609,
+          28.622739
+        ],
+        [
+          43.931609,
+          28.623039
+        ],
+        [
+          43.931826,
+          28.623039
+        ],
+        [
+          43.931826,
+          28.622739
+        ],
+        [
+          43.931609,
+          28.622739
+        ]
+      ],
+      "suprafata_detinuta_m2": 580,
+      "persoane": 760,
+      "densitate_m2": 1.31,
+      "distanta_echiv_m": 0.87,
+      "culoare": "galben",
+      "intensitate": 0.328,
+      "incredere": 0.9
+    },
+    {
+      "camera_id": "cam_084",
+      "tip_zona": "vip",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.931717,
+        "lon": 28.623575
+      },
+      "camp_vizual_detinut": [
+        [
+          43.931618,
+          28.623437
+        ],
+        [
+          43.931618,
+          28.623713
+        ],
+        [
+          43.931817,
+          28.623713
+        ],
+        [
+          43.931817,
+          28.623437
+        ],
+        [
+          43.931618,
+          28.623437
+        ]
+      ],
+      "suprafata_detinuta_m2": 490,
+      "persoane": 376,
+      "densitate_m2": 0.767,
+      "distanta_echiv_m": 1.14,
+      "culoare": "galben",
+      "intensitate": 0.192,
+      "incredere": 0.9
+    },
+    {
+      "camera_id": "cam_085",
+      "tip_zona": "vip",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932211,
+        "lon": 28.622889
+      },
+      "camp_vizual_detinut": [
+        [
+          43.93211,
+          28.622748
+        ],
+        [
+          43.93211,
+          28.62303
+        ],
+        [
+          43.932313,
+          28.62303
+        ],
+        [
+          43.932313,
+          28.622748
+        ],
+        [
+          43.93211,
+          28.622748
+        ]
+      ],
+      "suprafata_detinuta_m2": 510,
+      "persoane": 250,
+      "densitate_m2": 0.49,
+      "distanta_echiv_m": 1.43,
+      "culoare": "verde",
+      "intensitate": 0.123,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_086",
+      "tip_zona": "vip",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932211,
+        "lon": 28.623575
+      },
+      "camp_vizual_detinut": [
+        [
+          43.932132,
+          28.623465
+        ],
+        [
+          43.932132,
+          28.623685
+        ],
+        [
+          43.932291,
+          28.623685
+        ],
+        [
+          43.932291,
+          28.623465
+        ],
+        [
+          43.932132,
+          28.623465
+        ]
+      ],
+      "suprafata_detinuta_m2": 310,
+      "persoane": 125,
+      "densitate_m2": 0.403,
+      "distanta_echiv_m": 1.57,
+      "culoare": "verde",
+      "intensitate": 0.101,
+      "incredere": 0.9
+    },
+    {
+      "camera_id": "cam_087",
+      "tip_zona": "atractii",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.933694,
+        "lon": 28.620831
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933557,
+          28.620642
+        ],
+        [
+          43.933557,
+          28.62102
+        ],
+        [
+          43.93383,
+          28.62102
+        ],
+        [
+          43.93383,
+          28.620642
+        ],
+        [
+          43.933557,
+          28.620642
+        ]
+      ],
+      "suprafata_detinuta_m2": 920,
+      "persoane": 455,
+      "densitate_m2": 0.495,
+      "distanta_echiv_m": 1.42,
+      "culoare": "verde",
+      "intensitate": 0.124,
+      "incredere": 0.87
+    },
+    {
+      "camera_id": "cam_088",
+      "tip_zona": "atractii",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.933694,
+        "lon": 28.620145
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933541,
+          28.619934
+        ],
+        [
+          43.933541,
+          28.620357
+        ],
+        [
+          43.933846,
+          28.620357
+        ],
+        [
+          43.933846,
+          28.619934
+        ],
+        [
+          43.933541,
+          28.619934
+        ]
+      ],
+      "suprafata_detinuta_m2": 1150,
+      "persoane": 436,
+      "densitate_m2": 0.379,
+      "distanta_echiv_m": 1.62,
+      "culoare": "verde",
+      "intensitate": 0.095,
+      "incredere": 0.9
+    },
+    {
+      "camera_id": "cam_089",
+      "tip_zona": "atractii",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.933694,
+        "lon": 28.621517
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933539,
+          28.621302
+        ],
+        [
+          43.933539,
+          28.621732
+        ],
+        [
+          43.933849,
+          28.621732
+        ],
+        [
+          43.933849,
+          28.621302
+        ],
+        [
+          43.933539,
+          28.621302
+        ]
+      ],
+      "suprafata_detinuta_m2": 1190,
+      "persoane": 416,
+      "densitate_m2": 0.35,
+      "distanta_echiv_m": 1.69,
+      "culoare": "verde",
+      "intensitate": 0.087,
+      "incredere": 0.87
+    },
+    {
+      "camera_id": "cam_090",
+      "tip_zona": "atractii",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.9332,
+        "lon": 28.620831
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933047,
+          28.62062
+        ],
+        [
+          43.933047,
+          28.621043
+        ],
+        [
+          43.933352,
+          28.621043
+        ],
+        [
+          43.933352,
+          28.62062
+        ],
+        [
+          43.933047,
+          28.62062
+        ]
+      ],
+      "suprafata_detinuta_m2": 1150,
+      "persoane": 305,
+      "densitate_m2": 0.265,
+      "distanta_echiv_m": 1.94,
+      "culoare": "verde",
+      "intensitate": 0.066,
+      "incredere": 0.85
+    },
+    {
+      "camera_id": "cam_091",
+      "tip_zona": "atractii",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.934188,
+        "lon": 28.620831
+      },
+      "camp_vizual_detinut": [
+        [
+          43.934071,
+          28.62067
+        ],
+        [
+          43.934071,
+          28.620993
+        ],
+        [
+          43.934304,
+          28.620993
+        ],
+        [
+          43.934304,
+          28.62067
+        ],
+        [
+          43.934071,
+          28.62067
+        ]
+      ],
+      "suprafata_detinuta_m2": 670,
+      "persoane": 171,
+      "densitate_m2": 0.255,
+      "distanta_echiv_m": 1.98,
+      "culoare": "verde",
+      "intensitate": 0.064,
+      "incredere": 0.89
+    },
+    {
+      "camera_id": "cam_092",
+      "tip_zona": "atractii",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.9332,
+        "lon": 28.621517
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933054,
+          28.621315
+        ],
+        [
+          43.933054,
+          28.621719
+        ],
+        [
+          43.933345,
+          28.621719
+        ],
+        [
+          43.933345,
+          28.621315
+        ],
+        [
+          43.933054,
+          28.621315
+        ]
+      ],
+      "suprafata_detinuta_m2": 1050,
+      "persoane": 245,
+      "densitate_m2": 0.233,
+      "distanta_echiv_m": 2.07,
+      "culoare": "lime",
+      "intensitate": 0.058,
+      "incredere": 0.84
+    },
+    {
+      "camera_id": "cam_093",
+      "tip_zona": "atractii",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.934188,
+        "lon": 28.620145
+      },
+      "camp_vizual_detinut": [
+        [
+          43.934042,
+          28.619942
+        ],
+        [
+          43.934042,
+          28.620348
+        ],
+        [
+          43.934334,
+          28.620348
+        ],
+        [
+          43.934334,
+          28.619942
+        ],
+        [
+          43.934042,
+          28.619942
+        ]
+      ],
+      "suprafata_detinuta_m2": 1060,
+      "persoane": 189,
+      "densitate_m2": 0.178,
+      "distanta_echiv_m": 2.37,
+      "culoare": "lime",
+      "intensitate": 0.045,
+      "incredere": 0.89
+    },
+    {
+      "camera_id": "cam_094",
+      "tip_zona": "atractii",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.934188,
+        "lon": 28.621517
+      },
+      "camp_vizual_detinut": [
+        [
+          43.934062,
+          28.621343
+        ],
+        [
+          43.934062,
+          28.621691
+        ],
+        [
+          43.934313,
+          28.621691
+        ],
+        [
+          43.934313,
+          28.621343
+        ],
+        [
+          43.934062,
+          28.621343
+        ]
+      ],
+      "suprafata_detinuta_m2": 780,
+      "persoane": 129,
+      "densitate_m2": 0.165,
+      "distanta_echiv_m": 2.46,
+      "culoare": "lime",
+      "intensitate": 0.041,
+      "incredere": 0.87
+    },
+    {
+      "camera_id": "cam_095",
+      "tip_zona": "atractii",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.9332,
+        "lon": 28.620145
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933087,
+          28.619989
+        ],
+        [
+          43.933087,
+          28.620302
+        ],
+        [
+          43.933312,
+          28.620302
+        ],
+        [
+          43.933312,
+          28.619989
+        ],
+        [
+          43.933087,
+          28.619989
+        ]
+      ],
+      "suprafata_detinuta_m2": 630,
+      "persoane": 97,
+      "densitate_m2": 0.154,
+      "distanta_echiv_m": 2.55,
+      "culoare": "lime",
+      "intensitate": 0.038,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_096",
+      "tip_zona": "atractii",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.933694,
+        "lon": 28.622203
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933571,
+          28.622034
+        ],
+        [
+          43.933571,
+          28.622373
+        ],
+        [
+          43.933816,
+          28.622373
+        ],
+        [
+          43.933816,
+          28.622034
+        ],
+        [
+          43.933571,
+          28.622034
+        ]
+      ],
+      "suprafata_detinuta_m2": 740,
+      "persoane": 82,
+      "densitate_m2": 0.111,
+      "distanta_echiv_m": 3.0,
+      "culoare": "lime",
+      "intensitate": 0.028,
+      "incredere": 0.86
+    },
+    {
+      "camera_id": "cam_097",
+      "tip_zona": "atractii",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.933694,
+        "lon": 28.619459
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933559,
+          28.619272
+        ],
+        [
+          43.933559,
+          28.619646
+        ],
+        [
+          43.933828,
+          28.619646
+        ],
+        [
+          43.933828,
+          28.619272
+        ],
+        [
+          43.933559,
+          28.619272
+        ]
+      ],
+      "suprafata_detinuta_m2": 900,
+      "persoane": 88,
+      "densitate_m2": 0.098,
+      "distanta_echiv_m": 3.2,
+      "culoare": "lime",
+      "intensitate": 0.024,
+      "incredere": 0.87
+    },
+    {
+      "camera_id": "cam_098",
+      "tip_zona": "atractii",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.9332,
+        "lon": 28.622203
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933066,
+          28.622017
+        ],
+        [
+          43.933066,
+          28.622389
+        ],
+        [
+          43.933334,
+          28.622389
+        ],
+        [
+          43.933334,
+          28.622017
+        ],
+        [
+          43.933066,
+          28.622017
+        ]
+      ],
+      "suprafata_detinuta_m2": 890,
+      "persoane": 92,
+      "densitate_m2": 0.103,
+      "distanta_echiv_m": 3.11,
+      "culoare": "lime",
+      "intensitate": 0.026,
+      "incredere": 0.89
+    },
+    {
+      "camera_id": "cam_07",
+      "tip_zona": "poarta",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.933694,
+        "lon": 28.624261
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933593,
+          28.624122
+        ],
+        [
+          43.933593,
+          28.624401
+        ],
+        [
+          43.933794,
+          28.624401
+        ],
+        [
+          43.933794,
+          28.624122
+        ],
+        [
+          43.933593,
+          28.624122
+        ]
+      ],
+      "suprafata_detinuta_m2": 500,
+      "persoane": 268,
+      "densitate_m2": 0.536,
+      "distanta_echiv_m": 1.37,
+      "culoare": "verde",
+      "intensitate": 0.134,
+      "incredere": 0.89
+    },
+    {
+      "camera_id": "cam_099",
+      "tip_zona": "poarta",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.9332,
+        "lon": 28.624261
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933104,
+          28.624129
+        ],
+        [
+          43.933104,
+          28.624394
+        ],
+        [
+          43.933295,
+          28.624394
+        ],
+        [
+          43.933295,
+          28.624129
+        ],
+        [
+          43.933104,
+          28.624129
+        ]
+      ],
+      "suprafata_detinuta_m2": 450,
+      "persoane": 194,
+      "densitate_m2": 0.431,
+      "distanta_echiv_m": 1.52,
+      "culoare": "verde",
+      "intensitate": 0.108,
+      "incredere": 0.89
+    },
+    {
+      "camera_id": "cam_100",
+      "tip_zona": "poarta",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.934188,
+        "lon": 28.624261
+      },
+      "camp_vizual_detinut": [
+        [
+          43.93409,
+          28.624126
+        ],
+        [
+          43.93409,
+          28.624396
+        ],
+        [
+          43.934285,
+          28.624396
+        ],
+        [
+          43.934285,
+          28.624126
+        ],
+        [
+          43.93409,
+          28.624126
+        ]
+      ],
+      "suprafata_detinuta_m2": 470,
+      "persoane": 155,
+      "densitate_m2": 0.33,
+      "distanta_echiv_m": 1.74,
+      "culoare": "verde",
+      "intensitate": 0.082,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_101",
+      "tip_zona": "poarta",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.933694,
+        "lon": 28.623575
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933602,
+          28.623447
+        ],
+        [
+          43.933602,
+          28.623703
+        ],
+        [
+          43.933786,
+          28.623703
+        ],
+        [
+          43.933786,
+          28.623447
+        ],
+        [
+          43.933602,
+          28.623447
+        ]
+      ],
+      "suprafata_detinuta_m2": 420,
+      "persoane": 83,
+      "densitate_m2": 0.198,
+      "distanta_echiv_m": 2.25,
+      "culoare": "lime",
+      "intensitate": 0.049,
+      "incredere": 0.84
+    },
+    {
+      "camera_id": "cam_102",
+      "tip_zona": "poarta",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.9332,
+        "lon": 28.623575
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933105,
+          28.623444
+        ],
+        [
+          43.933105,
+          28.623706
+        ],
+        [
+          43.933294,
+          28.623706
+        ],
+        [
+          43.933294,
+          28.623444
+        ],
+        [
+          43.933105,
+          28.623444
+        ]
+      ],
+      "suprafata_detinuta_m2": 440,
+      "persoane": 54,
+      "densitate_m2": 0.123,
+      "distanta_echiv_m": 2.85,
+      "culoare": "lime",
+      "intensitate": 0.031,
+      "incredere": 0.9
+    },
+    {
+      "camera_id": "cam_103",
+      "tip_zona": "poarta",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.934188,
+        "lon": 28.623575
+      },
+      "camp_vizual_detinut": [
+        [
+          43.934088,
+          28.623437
+        ],
+        [
+          43.934088,
+          28.623713
+        ],
+        [
+          43.934287,
+          28.623713
+        ],
+        [
+          43.934287,
+          28.623437
+        ],
+        [
+          43.934088,
+          28.623437
+        ]
+      ],
+      "suprafata_detinuta_m2": 490,
+      "persoane": 44,
+      "densitate_m2": 0.09,
+      "distanta_echiv_m": 3.34,
+      "culoare": "lime",
+      "intensitate": 0.022,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_05",
+      "tip_zona": "plaja",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.933694,
+        "lon": 28.616715
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933493,
+          28.616436
+        ],
+        [
+          43.933493,
+          28.616994
+        ],
+        [
+          43.933895,
+          28.616994
+        ],
+        [
+          43.933895,
+          28.616436
+        ],
+        [
+          43.933493,
+          28.616436
+        ]
+      ],
+      "suprafata_detinuta_m2": 2000,
+      "persoane": 137,
+      "densitate_m2": 0.069,
+      "distanta_echiv_m": 3.82,
+      "culoare": "lime",
+      "intensitate": 0.017,
+      "incredere": 0.83
+    },
+    {
+      "camera_id": "cam_104",
+      "tip_zona": "plaja",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.933694,
+        "lon": 28.616029
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933501,
+          28.615761
+        ],
+        [
+          43.933501,
+          28.616297
+        ],
+        [
+          43.933886,
+          28.616297
+        ],
+        [
+          43.933886,
+          28.615761
+        ],
+        [
+          43.933501,
+          28.615761
+        ]
+      ],
+      "suprafata_detinuta_m2": 1840,
+      "persoane": 175,
+      "densitate_m2": 0.095,
+      "distanta_echiv_m": 3.24,
+      "culoare": "lime",
+      "intensitate": 0.024,
+      "incredere": 0.9
+    },
+    {
+      "camera_id": "cam_105",
+      "tip_zona": "plaja",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.9332,
+        "lon": 28.616715
+      },
+      "camp_vizual_detinut": [
+        [
+          43.932983,
+          28.616414
+        ],
+        [
+          43.932983,
+          28.617016
+        ],
+        [
+          43.933416,
+          28.617016
+        ],
+        [
+          43.933416,
+          28.616414
+        ],
+        [
+          43.932983,
+          28.616414
+        ]
+      ],
+      "suprafata_detinuta_m2": 2330,
+      "persoane": 235,
+      "densitate_m2": 0.101,
+      "distanta_echiv_m": 3.15,
+      "culoare": "lime",
+      "intensitate": 0.025,
+      "incredere": 0.87
+    },
+    {
+      "camera_id": "cam_106",
+      "tip_zona": "plaja",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.933694,
+        "lon": 28.617401
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933474,
+          28.617096
+        ],
+        [
+          43.933474,
+          28.617706
+        ],
+        [
+          43.933913,
+          28.617706
+        ],
+        [
+          43.933913,
+          28.617096
+        ],
+        [
+          43.933474,
+          28.617096
+        ]
+      ],
+      "suprafata_detinuta_m2": 2390,
+      "persoane": 203,
+      "densitate_m2": 0.085,
+      "distanta_echiv_m": 3.43,
+      "culoare": "lime",
+      "intensitate": 0.021,
+      "incredere": 0.89
+    },
+    {
+      "camera_id": "cam_107",
+      "tip_zona": "plaja",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.934188,
+        "lon": 28.616715
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933991,
+          28.616442
+        ],
+        [
+          43.933991,
+          28.616988
+        ],
+        [
+          43.934384,
+          28.616988
+        ],
+        [
+          43.934384,
+          28.616442
+        ],
+        [
+          43.933991,
+          28.616442
+        ]
+      ],
+      "suprafata_detinuta_m2": 1910,
+      "persoane": 126,
+      "densitate_m2": 0.066,
+      "distanta_echiv_m": 3.89,
+      "culoare": "lime",
+      "intensitate": 0.016,
+      "incredere": 0.89
+    },
+    {
+      "camera_id": "cam_108",
+      "tip_zona": "plaja",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.9332,
+        "lon": 28.616029
+      },
+      "camp_vizual_detinut": [
+        [
+          43.932988,
+          28.615736
+        ],
+        [
+          43.932988,
+          28.616322
+        ],
+        [
+          43.933411,
+          28.616322
+        ],
+        [
+          43.933411,
+          28.615736
+        ],
+        [
+          43.932988,
+          28.615736
+        ]
+      ],
+      "suprafata_detinuta_m2": 2210,
+      "persoane": 137,
+      "densitate_m2": 0.062,
+      "distanta_echiv_m": 4.02,
+      "culoare": "lime",
+      "intensitate": 0.015,
+      "incredere": 0.89
+    },
+    {
+      "camera_id": "cam_109",
+      "tip_zona": "plaja",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.934188,
+        "lon": 28.616029
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933979,
+          28.615739
+        ],
+        [
+          43.933979,
+          28.616319
+        ],
+        [
+          43.934396,
+          28.616319
+        ],
+        [
+          43.934396,
+          28.615739
+        ],
+        [
+          43.933979,
+          28.615739
+        ]
+      ],
+      "suprafata_detinuta_m2": 2160,
+      "persoane": 113,
+      "densitate_m2": 0.052,
+      "distanta_echiv_m": 4.37,
+      "culoare": "lime",
+      "intensitate": 0.013,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_110",
+      "tip_zona": "plaja",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.934188,
+        "lon": 28.617401
+      },
+      "camp_vizual_detinut": [
+        [
+          43.93397,
+          28.617098
+        ],
+        [
+          43.93397,
+          28.617704
+        ],
+        [
+          43.934406,
+          28.617704
+        ],
+        [
+          43.934406,
+          28.617098
+        ],
+        [
+          43.93397,
+          28.617098
+        ]
+      ],
+      "suprafata_detinuta_m2": 2360,
+      "persoane": 107,
+      "densitate_m2": 0.045,
+      "distanta_echiv_m": 4.7,
+      "culoare": "lime",
+      "intensitate": 0.011,
+      "incredere": 0.87
+    },
+    {
+      "camera_id": "cam_111",
+      "tip_zona": "plaja",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.933694,
+        "lon": 28.618087
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933481,
+          28.617791
+        ],
+        [
+          43.933481,
+          28.618383
+        ],
+        [
+          43.933907,
+          28.618383
+        ],
+        [
+          43.933907,
+          28.617791
+        ],
+        [
+          43.933481,
+          28.617791
+        ]
+      ],
+      "suprafata_detinuta_m2": 2250,
+      "persoane": 88,
+      "densitate_m2": 0.039,
+      "distanta_echiv_m": 5.06,
+      "culoare": "lime",
+      "intensitate": 0.01,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_112",
+      "tip_zona": "plaja",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.933694,
+        "lon": 28.615343
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933479,
+          28.615045
+        ],
+        [
+          43.933479,
+          28.615641
+        ],
+        [
+          43.933908,
+          28.615641
+        ],
+        [
+          43.933908,
+          28.615045
+        ],
+        [
+          43.933479,
+          28.615045
+        ]
+      ],
+      "suprafata_detinuta_m2": 2280,
+      "persoane": 76,
+      "densitate_m2": 0.033,
+      "distanta_echiv_m": 5.48,
+      "culoare": "lime",
+      "intensitate": 0.008,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_113",
+      "tip_zona": "plaja",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932706,
+        "lon": 28.616029
+      },
+      "camp_vizual_detinut": [
+        [
+          43.932508,
+          28.615754
+        ],
+        [
+          43.932508,
+          28.616304
+        ],
+        [
+          43.932903,
+          28.616304
+        ],
+        [
+          43.932903,
+          28.615754
+        ],
+        [
+          43.932508,
+          28.615754
+        ]
+      ],
+      "suprafata_detinuta_m2": 1940,
+      "persoane": 64,
+      "densitate_m2": 0.033,
+      "distanta_echiv_m": 5.51,
+      "culoare": "lime",
+      "intensitate": 0.008,
+      "incredere": 0.87
+    },
+    {
+      "camera_id": "cam_114",
+      "tip_zona": "plaja",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.934188,
+        "lon": 28.618087
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933972,
+          28.617788
+        ],
+        [
+          43.933972,
+          28.618386
+        ],
+        [
+          43.934403,
+          28.618386
+        ],
+        [
+          43.934403,
+          28.617788
+        ],
+        [
+          43.933972,
+          28.617788
+        ]
+      ],
+      "suprafata_detinuta_m2": 2300,
+      "persoane": 75,
+      "densitate_m2": 0.033,
+      "distanta_echiv_m": 5.54,
+      "culoare": "lime",
+      "intensitate": 0.008,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_115",
+      "tip_zona": "piata_intrare",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932706,
+        "lon": 28.624261
+      },
+      "camp_vizual_detinut": [
+        [
+          43.93253,
+          28.624018
+        ],
+        [
+          43.93253,
+          28.624504
+        ],
+        [
+          43.932881,
+          28.624504
+        ],
+        [
+          43.932881,
+          28.624018
+        ],
+        [
+          43.93253,
+          28.624018
+        ]
+      ],
+      "suprafata_detinuta_m2": 1520,
+      "persoane": 464,
+      "densitate_m2": 0.305,
+      "distanta_echiv_m": 1.81,
+      "culoare": "verde",
+      "intensitate": 0.076,
+      "incredere": 0.87
+    },
+    {
+      "camera_id": "cam_116",
+      "tip_zona": "piata_intrare",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932706,
+        "lon": 28.623575
+      },
+      "camp_vizual_detinut": [
+        [
+          43.932546,
+          28.623354
+        ],
+        [
+          43.932546,
+          28.623797
+        ],
+        [
+          43.932865,
+          28.623797
+        ],
+        [
+          43.932865,
+          28.623354
+        ],
+        [
+          43.932546,
+          28.623354
+        ]
+      ],
+      "suprafata_detinuta_m2": 1260,
+      "persoane": 213,
+      "densitate_m2": 0.169,
+      "distanta_echiv_m": 2.43,
+      "culoare": "lime",
+      "intensitate": 0.042,
+      "incredere": 0.87
+    },
+    {
+      "camera_id": "cam_117",
+      "tip_zona": "piata_intrare",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932211,
+        "lon": 28.624261
+      },
+      "camp_vizual_detinut": [
+        [
+          43.932054,
+          28.624043
+        ],
+        [
+          43.932054,
+          28.62448
+        ],
+        [
+          43.932369,
+          28.62448
+        ],
+        [
+          43.932369,
+          28.624043
+        ],
+        [
+          43.932054,
+          28.624043
+        ]
+      ],
+      "suprafata_detinuta_m2": 1230,
+      "persoane": 104,
+      "densitate_m2": 0.085,
+      "distanta_echiv_m": 3.44,
+      "culoare": "lime",
+      "intensitate": 0.021,
+      "incredere": 0.88
+    },
+    {
+      "camera_id": "cam_118",
+      "tip_zona": "piata_intrare",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.932706,
+        "lon": 28.622889
+      },
+      "camp_vizual_detinut": [
+        [
+          43.932547,
+          28.622669
+        ],
+        [
+          43.932547,
+          28.62311
+        ],
+        [
+          43.932864,
+          28.62311
+        ],
+        [
+          43.932864,
+          28.622669
+        ],
+        [
+          43.932547,
+          28.622669
+        ]
+      ],
+      "suprafata_detinuta_m2": 1250,
+      "persoane": 59,
+      "densitate_m2": 0.047,
+      "distanta_echiv_m": 4.6,
+      "culoare": "lime",
+      "intensitate": 0.012,
+      "incredere": 0.86
+    },
+    {
+      "camera_id": "cam_119",
+      "tip_zona": "medical",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.933694,
+        "lon": 28.618773
+      },
+      "camp_vizual_detinut": [
+        [
+          43.933633,
+          28.618689
+        ],
+        [
+          43.933633,
+          28.618857
+        ],
+        [
+          43.933754,
+          28.618857
+        ],
+        [
+          43.933754,
+          28.618689
+        ],
+        [
+          43.933633,
+          28.618689
+        ]
+      ],
+      "suprafata_detinuta_m2": 180,
+      "persoane": 16,
+      "densitate_m2": 0.089,
+      "distanta_echiv_m": 3.35,
+      "culoare": "lime",
+      "intensitate": 0.022,
+      "incredere": 0.9
+    },
+    {
+      "camera_id": "cam_120",
+      "tip_zona": "medical",
+      "status": "online",
+      "pozitie": {
+        "lat": 43.934188,
+        "lon": 28.619459
+      },
+      "camp_vizual_detinut": [
+        [
+          43.934129,
+          28.619378
+        ],
+        [
+          43.934129,
+          28.61954
+        ],
+        [
+          43.934246,
+          28.61954
+        ],
+        [
+          43.934246,
+          28.619378
+        ],
+        [
+          43.934129,
+          28.619378
+        ]
+      ],
+      "suprafata_detinuta_m2": 170,
+      "persoane": 4,
+      "densitate_m2": 0.024,
+      "distanta_echiv_m": 6.52,
+      "culoare": "lime",
+      "intensitate": 0.006,
+      "incredere": 0.88
+    }
+  ]
+}

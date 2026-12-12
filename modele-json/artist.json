@@ -1,0 +1,19 @@
+{
+  "artist_id": "art_017",
+  "nume": "Headliner X",
+  "tip": "headliner",
+  "gen_muzical": ["hip-hop"],
+  "tara": "US",
+  "surse": {
+    "spotify_popularitate": 82,
+    "spotify_urmaritori": 4100000,
+    "youtube_abonati": 2300000,
+    "instagram_urmaritori": null,
+    "data_colectare": "2026-08-01"
+  },
+  "bilete": {"zi": "2026-08-15", "vandute_zi": 24000, "percentil_zi": 92},
+  "istoric_nibiru": [{"data": "2026-07-18", "scena": "main_stage", "densitate_max_m2": 4.6}],
+  "concerte": [{"concert_id": "c_042", "scena": "main_stage", "start": "2026-08-15T22:00", "final": "2026-08-15T23:30"}],
+  "corectie_manuala": null,
+  "artist_popularitate": 87
+}

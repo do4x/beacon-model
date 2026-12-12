@@ -5,3 +5,9 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 .DS_Store
+
+# Fisiere mari sau generate, doar local
+node_modules/
+*.mp4
+predictie/predictii/
+heatmaps/randuri_referinta.jsonl

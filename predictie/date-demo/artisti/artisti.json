@@ -1,0 +1,314 @@
+[
+ {
+  "artist_id": "demo_n_01_01",
+  "nume": "Artist demo n_01/1",
+  "corectie_manuala": null,
+  "artist_popularitate": 62
+ },
+ {
+  "artist_id": "demo_n_01_02",
+  "nume": "Artist demo n_01/2",
+  "corectie_manuala": null,
+  "artist_popularitate": 18
+ },
+ {
+  "artist_id": "demo_n_01_03",
+  "nume": "Artist demo n_01/3",
+  "corectie_manuala": null,
+  "artist_popularitate": 60
+ },
+ {
+  "artist_id": "demo_n_01_04",
+  "nume": "Artist demo n_01/4",
+  "corectie_manuala": null,
+  "artist_popularitate": 66
+ },
+ {
+  "artist_id": "demo_n_01_05",
+  "nume": "Artist demo n_01/5",
+  "corectie_manuala": null,
+  "artist_popularitate": 90
+ },
+ {
+  "artist_id": "demo_n_01_06",
+  "nume": "Artist demo n_01/6",
+  "corectie_manuala": null,
+  "artist_popularitate": 20
+ },
+ {
+  "artist_id": "demo_n_01_07",
+  "nume": "Artist demo n_01/7",
+  "corectie_manuala": null,
+  "artist_popularitate": 75
+ },
+ {
+  "artist_id": "demo_n_02_01",
+  "nume": "Artist demo n_02/1",
+  "corectie_manuala": null,
+  "artist_popularitate": 72
+ },
+ {
+  "artist_id": "demo_n_02_02",
+  "nume": "Artist demo n_02/2",
+  "corectie_manuala": null,
+  "artist_popularitate": 70
+ },
+ {
+  "artist_id": "demo_n_02_03",
+  "nume": "Artist demo n_02/3",
+  "corectie_manuala": null,
+  "artist_popularitate": 67
+ },
+ {
+  "artist_id": "demo_n_02_04",
+  "nume": "Artist demo n_02/4",
+  "corectie_manuala": null,
+  "artist_popularitate": 62
+ },
+ {
+  "artist_id": "demo_n_02_05",
+  "nume": "Artist demo n_02/5",
+  "corectie_manuala": null,
+  "artist_popularitate": 86
+ },
+ {
+  "artist_id": "demo_n_02_06",
+  "nume": "Artist demo n_02/6",
+  "corectie_manuala": null,
+  "artist_popularitate": 46
+ },
+ {
+  "artist_id": "demo_n_03_01",
+  "nume": "Artist demo n_03/1",
+  "corectie_manuala": null,
+  "artist_popularitate": 22
+ },
+ {
+  "artist_id": "demo_n_03_02",
+  "nume": "Artist demo n_03/2",
+  "corectie_manuala": null,
+  "artist_popularitate": 45
+ },
+ {
+  "artist_id": "demo_n_03_03",
+  "nume": "Artist demo n_03/3",
+  "corectie_manuala": null,
+  "artist_popularitate": 60
+ },
+ {
+  "artist_id": "demo_n_03_04",
+  "nume": "Artist demo n_03/4",
+  "corectie_manuala": null,
+  "artist_popularitate": 80
+ },
+ {
+  "artist_id": "demo_n_03_05",
+  "nume": "Artist demo n_03/5",
+  "corectie_manuala": null,
+  "artist_popularitate": 88
+ },
+ {
+  "artist_id": "demo_n_04_01",
+  "nume": "Artist demo n_04/1",
+  "corectie_manuala": null,
+  "artist_popularitate": 25
+ },
+ {
+  "artist_id": "demo_n_04_02",
+  "nume": "Artist demo n_04/2",
+  "corectie_manuala": null,
+  "artist_popularitate": 58
+ },
+ {
+  "artist_id": "demo_n_04_03",
+  "nume": "Artist demo n_04/3",
+  "corectie_manuala": null,
+  "artist_popularitate": 55
+ },
+ {
+  "artist_id": "demo_n_05_01",
+  "nume": "Artist demo n_05/1",
+  "corectie_manuala": null,
+  "artist_popularitate": 18
+ },
+ {
+  "artist_id": "demo_n_05_02",
+  "nume": "Artist demo n_05/2",
+  "corectie_manuala": null,
+  "artist_popularitate": 22
+ },
+ {
+  "artist_id": "demo_n_05_03",
+  "nume": "Artist demo n_05/3",
+  "corectie_manuala": null,
+  "artist_popularitate": 20
+ },
+ {
+  "artist_id": "demo_n_06_01",
+  "nume": "Artist demo n_06/1",
+  "corectie_manuala": null,
+  "artist_popularitate": 45
+ },
+ {
+  "artist_id": "demo_n_06_02",
+  "nume": "Artist demo n_06/2",
+  "corectie_manuala": null,
+  "artist_popularitate": 60
+ },
+ {
+  "artist_id": "demo_n_06_03",
+  "nume": "Artist demo n_06/3",
+  "corectie_manuala": null,
+  "artist_popularitate": 68
+ },
+ {
+  "artist_id": "demo_n_06_04",
+  "nume": "Artist demo n_06/4",
+  "corectie_manuala": null,
+  "artist_popularitate": 88
+ },
+ {
+  "artist_id": "demo_n_06_05",
+  "nume": "Artist demo n_06/5",
+  "corectie_manuala": null,
+  "artist_popularitate": 70
+ },
+ {
+  "artist_id": "demo_n_06_06",
+  "nume": "Artist demo n_06/6",
+  "corectie_manuala": null,
+  "artist_popularitate": 100
+ },
+ {
+  "artist_id": "demo_n_06_07",
+  "nume": "Artist demo n_06/7",
+  "corectie_manuala": null,
+  "artist_popularitate": 80
+ },
+ {
+  "artist_id": "demo_n_06_08",
+  "nume": "Artist demo n_06/8",
+  "corectie_manuala": null,
+  "artist_popularitate": 97
+ },
+ {
+  "artist_id": "demo_n_06_09",
+  "nume": "Artist demo n_06/9",
+  "corectie_manuala": null,
+  "artist_popularitate": 94
+ },
+ {
+  "artist_id": "demo_n_07_01",
+  "nume": "Artist demo n_07/1",
+  "corectie_manuala": null,
+  "artist_popularitate": 60
+ },
+ {
+  "artist_id": "demo_n_07_02",
+  "nume": "Artist demo n_07/2",
+  "corectie_manuala": null,
+  "artist_popularitate": 62
+ },
+ {
+  "artist_id": "demo_n_07_03",
+  "nume": "Artist demo n_07/3",
+  "corectie_manuala": null,
+  "artist_popularitate": 97
+ },
+ {
+  "artist_id": "demo_n_07_04",
+  "nume": "Artist demo n_07/4",
+  "corectie_manuala": null,
+  "artist_popularitate": 94
+ },
+ {
+  "artist_id": "demo_n_07_05",
+  "nume": "Artist demo n_07/5",
+  "corectie_manuala": null,
+  "artist_popularitate": 20
+ },
+ {
+  "artist_id": "demo_n_08_01",
+  "nume": "Artist demo n_08/1",
+  "corectie_manuala": null,
+  "artist_popularitate": 25
+ },
+ {
+  "artist_id": "demo_n_08_02",
+  "nume": "Artist demo n_08/2",
+  "corectie_manuala": null,
+  "artist_popularitate": 62
+ },
+ {
+  "artist_id": "demo_n_08_03",
+  "nume": "Artist demo n_08/3",
+  "corectie_manuala": null,
+  "artist_popularitate": 58
+ },
+ {
+  "artist_id": "demo_n_08_04",
+  "nume": "Artist demo n_08/4",
+  "corectie_manuala": null,
+  "artist_popularitate": 82
+ },
+ {
+  "artist_id": "demo_n_09_01",
+  "nume": "Artist demo n_09/1",
+  "corectie_manuala": null,
+  "artist_popularitate": 22
+ },
+ {
+  "artist_id": "demo_n_09_02",
+  "nume": "Artist demo n_09/2",
+  "corectie_manuala": null,
+  "artist_popularitate": 70
+ },
+ {
+  "artist_id": "demo_n_09_03",
+  "nume": "Artist demo n_09/3",
+  "corectie_manuala": null,
+  "artist_popularitate": 63
+ },
+ {
+  "artist_id": "demo_n_09_04",
+  "nume": "Artist demo n_09/4",
+  "corectie_manuala": null,
+  "artist_popularitate": 85
+ },
+ {
+  "artist_id": "demo_n_09_05",
+  "nume": "Artist demo n_09/5",
+  "corectie_manuala": null,
+  "artist_popularitate": 78
+ },
+ {
+  "artist_id": "demo_n_09_06",
+  "nume": "Artist demo n_09/6",
+  "corectie_manuala": null,
+  "artist_popularitate": 82
+ },
+ {
+  "artist_id": "demo_n_10_01",
+  "nume": "Artist demo n_10/1",
+  "corectie_manuala": null,
+  "artist_popularitate": 18
+ },
+ {
+  "artist_id": "demo_n_10_02",
+  "nume": "Artist demo n_10/2",
+  "corectie_manuala": null,
+  "artist_popularitate": 72
+ },
+ {
+  "artist_id": "demo_n_10_03",
+  "nume": "Artist demo n_10/3",
+  "corectie_manuala": null,
+  "artist_popularitate": 60
+ },
+ {
+  "artist_id": "demo_n_10_04",
+  "nume": "Artist demo n_10/4",
+  "corectie_manuala": null,
+  "artist_popularitate": 46
+ }
+]

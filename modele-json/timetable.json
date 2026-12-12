@@ -1,0 +1,33 @@
+{
+  "noapte_id": "n_05",
+  "data": "2026-08-15",
+  "zi_saptamana": "sambata",
+  "sarbatoare": true,
+  "eveniment": "Nibiru Nights · Sâmbătă",
+  "tip_seara": "hip-hop international",
+  "deschidere_porti": "18:00",
+  "inchidere": "03:00",
+  "capacitate": 90000,
+  "bilete": {
+    "vanzari": [
+      {"zile_inainte": 60, "vandute": 31000},
+      {"zile_inainte": 30, "vandute": 58000},
+      {"zile_inainte": 7, "vandute": 76000},
+      {"zile_inainte": 1, "vandute": 82000}
+    ],
+    "total_final": 84000
+  },
+  "meteo": {
+    "prognoza": [
+      {"zile_inainte": 7, "temperatura": 28, "sansa_ploaie": 0.2},
+      {"zile_inainte": 1, "temperatura": 27, "sansa_ploaie": 0.1}
+    ],
+    "real": {"temperatura": 27, "ploaie": false}
+  },
+  "evenimente_concurente": [],
+  "concerte": [
+    {"concert_id": "n05_c01", "artist_id": "art_001", "scena": "main_stage", "start": "22:00", "final": "23:30", "slot": "headliner"},
+    {"concert_id": "n05_c02", "artist_id": "art_005", "scena": "arena", "start": "20:30", "final": "22:30", "slot": "co-headliner"}
+  ],
+  "nivel_aglomerare_proiectat": "extrem"
+}

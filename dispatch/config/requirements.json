@@ -1,0 +1,12 @@
+{
+  "medical": {
+    "skills": ["prim_ajutor"],
+    "departments": [],
+    "escalations": [
+      {
+        "keywords": ["fractur", "rupt", "sange", "insanger", "hemoragi", "broken", "bleed"],
+        "departments": ["medical"]
+      }
+    ]
+  }
+}

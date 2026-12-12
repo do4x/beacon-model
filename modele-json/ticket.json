@@ -1,0 +1,31 @@
+{
+  "bilet_id": "t_0004821733",
+  "comanda_id": "o_0001934410",
+  "cumparator_id": "c_8f3a91d2",
+  "tip_bilet": "bilet_zi",
+  "categorie": "general",
+  "acces": {
+    "nopti_valabile": ["n_06"],
+    "zone": ["general", "promenada"],
+    "fast_lane": false
+  },
+  "pret": {"valoare": 179, "moneda": "RON", "val_pret": "val_2"},
+  "cumparare": {
+    "ts": "2026-07-02T14:31:00",
+    "canal": "online",
+    "zile_inainte_de_noapte": {"n_06": 44}
+  },
+  "cumparator": {
+    "grupa_varsta": "18-24",
+    "minor": false,
+    "judet": "B",
+    "tara": "RO",
+    "bilete_in_comanda": 4
+  },
+  "transport": {"transfer_organizat": true, "plecare_din": "Bucuresti", "parcare": false},
+  "vine_pentru": ["art_001"],
+  "status": "valid",
+  "checkin": [
+    {"noapte_id": "n_06", "ts": "2026-08-15T21:12:40", "poarta": "poarta_2", "fast_lane": false}
+  ]
+}

@@ -15,5 +15,7 @@ module=beacon.demo
 if [[ "${1:-}" == "--webcam" ]]; then
     module=beacon.webcam
     shift
+elif [[ "${1:-}" == "--video" ]]; then
+    module=beacon.video
 fi
 exec uv run --locked --python 3.11 python -m "$module" "$@"

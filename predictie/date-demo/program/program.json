@@ -1,0 +1,772 @@
+[
+ {
+  "reconstruit": true,
+  "noapte_id": "n_01",
+  "data": "2026-07-10",
+  "zi_saptamana": "vineri",
+  "sarbatoare": false,
+  "eveniment": "Noaptea n_01 (demo)",
+  "tip_seara": "hip-hop",
+  "deschidere_porti": "18:00",
+  "inchidere": "03:00",
+  "capacitate": 90000,
+  "bilete": {
+   "vanzari": [
+    {
+     "zile_inainte": 30,
+     "vandute": 37247
+    },
+    {
+     "zile_inainte": 14,
+     "vandute": 44013
+    },
+    {
+     "zile_inainte": 7,
+     "vandute": 46198
+    },
+    {
+     "zile_inainte": 1,
+     "vandute": 55708
+    }
+   ]
+  },
+  "evenimente_concurente": [],
+  "concerte": [
+   {
+    "concert_id": "n_01_c01",
+    "artist_id": "demo_n_01_01",
+    "scena": "main_stage",
+    "start": "19:15",
+    "final": "20:00",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_01_c02",
+    "artist_id": "demo_n_01_02",
+    "scena": "scena_promenada",
+    "start": "19:30",
+    "final": "20:30",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_01_c03",
+    "artist_id": "demo_n_01_03",
+    "scena": "arena",
+    "start": "20:00",
+    "final": "21:00",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_01_c04",
+    "artist_id": "demo_n_01_04",
+    "scena": "main_stage",
+    "start": "20:45",
+    "final": "21:45",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_01_c05",
+    "artist_id": "demo_n_01_05",
+    "scena": "main_stage",
+    "start": "22:30",
+    "final": "00:00",
+    "slot": "headliner"
+   },
+   {
+    "concert_id": "n_01_c06",
+    "artist_id": "demo_n_01_06",
+    "scena": "main_stage",
+    "start": "00:15",
+    "final": "02:30",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_01_c07",
+    "artist_id": "demo_n_01_07",
+    "scena": "arena",
+    "start": "00:30",
+    "final": "01:30",
+    "slot": "support"
+   }
+  ]
+ },
+ {
+  "reconstruit": true,
+  "noapte_id": "n_02",
+  "data": "2026-07-11",
+  "zi_saptamana": "sambata",
+  "sarbatoare": false,
+  "eveniment": "Noaptea n_02 (demo)",
+  "tip_seara": "hip-hop",
+  "deschidere_porti": "18:00",
+  "inchidere": "03:00",
+  "capacitate": 90000,
+  "bilete": {
+   "vanzari": [
+    {
+     "zile_inainte": 30,
+     "vandute": 47311
+    },
+    {
+     "zile_inainte": 14,
+     "vandute": 53915
+    },
+    {
+     "zile_inainte": 7,
+     "vandute": 56366
+    },
+    {
+     "zile_inainte": 1,
+     "vandute": 67001
+    }
+   ]
+  },
+  "evenimente_concurente": [],
+  "concerte": [
+   {
+    "concert_id": "n_02_c01",
+    "artist_id": "demo_n_02_01",
+    "scena": "main_stage",
+    "start": "19:30",
+    "final": "20:15",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_02_c02",
+    "artist_id": "demo_n_02_02",
+    "scena": "arena",
+    "start": "20:30",
+    "final": "21:30",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_02_c03",
+    "artist_id": "demo_n_02_03",
+    "scena": "main_stage",
+    "start": "21:00",
+    "final": "22:00",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_02_c04",
+    "artist_id": "demo_n_02_04",
+    "scena": "arena",
+    "start": "22:00",
+    "final": "23:00",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_02_c05",
+    "artist_id": "demo_n_02_05",
+    "scena": "main_stage",
+    "start": "23:00",
+    "final": "00:30",
+    "slot": "headliner"
+   },
+   {
+    "concert_id": "n_02_c06",
+    "artist_id": "demo_n_02_06",
+    "scena": "arena",
+    "start": "00:45",
+    "final": "01:45",
+    "slot": "support"
+   }
+  ]
+ },
+ {
+  "reconstruit": true,
+  "noapte_id": "n_03",
+  "data": "2026-07-21",
+  "zi_saptamana": "marti",
+  "sarbatoare": false,
+  "eveniment": "Noaptea n_03 (demo)",
+  "tip_seara": "manele",
+  "deschidere_porti": "18:00",
+  "inchidere": "03:00",
+  "capacitate": 90000,
+  "bilete": {
+   "vanzari": [
+    {
+     "zile_inainte": 30,
+     "vandute": 19533
+    },
+    {
+     "zile_inainte": 14,
+     "vandute": 23282
+    },
+    {
+     "zile_inainte": 7,
+     "vandute": 24523
+    },
+    {
+     "zile_inainte": 1,
+     "vandute": 29903
+    }
+   ]
+  },
+  "evenimente_concurente": [],
+  "concerte": [
+   {
+    "concert_id": "n_03_c01",
+    "artist_id": "demo_n_03_01",
+    "scena": "scena_promenada",
+    "start": "19:30",
+    "final": "20:30",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_03_c02",
+    "artist_id": "demo_n_03_02",
+    "scena": "main_stage",
+    "start": "20:00",
+    "final": "20:45",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_03_c03",
+    "artist_id": "demo_n_03_03",
+    "scena": "main_stage",
+    "start": "21:15",
+    "final": "22:15",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_03_c04",
+    "artist_id": "demo_n_03_04",
+    "scena": "arena",
+    "start": "21:45",
+    "final": "22:45",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_03_c05",
+    "artist_id": "demo_n_03_05",
+    "scena": "main_stage",
+    "start": "23:00",
+    "final": "00:30",
+    "slot": "headliner"
+   }
+  ]
+ },
+ {
+  "reconstruit": true,
+  "noapte_id": "n_04",
+  "data": "2026-07-22",
+  "zi_saptamana": "miercuri",
+  "sarbatoare": false,
+  "eveniment": "Noaptea n_04 (demo)",
+  "tip_seara": "trap",
+  "deschidere_porti": "18:00",
+  "inchidere": "03:00",
+  "capacitate": 90000,
+  "bilete": {
+   "vanzari": [
+    {
+     "zile_inainte": 30,
+     "vandute": 4821
+    },
+    {
+     "zile_inainte": 14,
+     "vandute": 6839
+    },
+    {
+     "zile_inainte": 7,
+     "vandute": 7926
+    },
+    {
+     "zile_inainte": 1,
+     "vandute": 9999
+    }
+   ]
+  },
+  "evenimente_concurente": [
+   {
+    "nume": "necunoscut"
+   }
+  ],
+  "concerte": [
+   {
+    "concert_id": "n_04_c01",
+    "artist_id": "demo_n_04_01",
+    "scena": "scena_promenada",
+    "start": "20:00",
+    "final": "21:00",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_04_c02",
+    "artist_id": "demo_n_04_02",
+    "scena": "arena",
+    "start": "21:00",
+    "final": "22:00",
+    "slot": "headliner"
+   },
+   {
+    "concert_id": "n_04_c03",
+    "artist_id": "demo_n_04_03",
+    "scena": "arena",
+    "start": "22:30",
+    "final": "23:30",
+    "slot": "support"
+   }
+  ]
+ },
+ {
+  "reconstruit": true,
+  "noapte_id": "n_05",
+  "data": "2026-08-03",
+  "zi_saptamana": "luni",
+  "sarbatoare": false,
+  "eveniment": "Noaptea n_05 (demo)",
+  "tip_seara": "rock",
+  "deschidere_porti": "18:00",
+  "inchidere": "03:00",
+  "capacitate": 90000,
+  "bilete": {
+   "vanzari": [
+    {
+     "zile_inainte": 30,
+     "vandute": 1132
+    },
+    {
+     "zile_inainte": 14,
+     "vandute": 1679
+    },
+    {
+     "zile_inainte": 7,
+     "vandute": 2065
+    },
+    {
+     "zile_inainte": 1,
+     "vandute": 2668
+    }
+   ]
+  },
+  "evenimente_concurente": [],
+  "concerte": [
+   {
+    "concert_id": "n_05_c01",
+    "artist_id": "demo_n_05_01",
+    "scena": "scena_promenada",
+    "start": "20:00",
+    "final": "21:00",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_05_c02",
+    "artist_id": "demo_n_05_02",
+    "scena": "scena_promenada",
+    "start": "21:30",
+    "final": "22:30",
+    "slot": "headliner"
+   },
+   {
+    "concert_id": "n_05_c03",
+    "artist_id": "demo_n_05_03",
+    "scena": "scena_promenada",
+    "start": "23:00",
+    "final": "01:00",
+    "slot": "support"
+   }
+  ]
+ },
+ {
+  "reconstruit": true,
+  "noapte_id": "n_06",
+  "data": "2026-08-15",
+  "zi_saptamana": "sambata",
+  "sarbatoare": true,
+  "eveniment": "Noaptea n_06 (demo)",
+  "tip_seara": "hip-hop",
+  "deschidere_porti": "18:00",
+  "inchidere": "03:00",
+  "capacitate": 90000,
+  "bilete": {
+   "vanzari": [
+    {
+     "zile_inainte": 30,
+     "vandute": 73979
+    },
+    {
+     "zile_inainte": 14,
+     "vandute": 75946
+    },
+    {
+     "zile_inainte": 7,
+     "vandute": 76160
+    },
+    {
+     "zile_inainte": 1,
+     "vandute": 85280
+    }
+   ]
+  },
+  "evenimente_concurente": [],
+  "concerte": [
+   {
+    "concert_id": "n_06_c01",
+    "artist_id": "demo_n_06_01",
+    "scena": "main_stage",
+    "start": "19:00",
+    "final": "19:45",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_06_c02",
+    "artist_id": "demo_n_06_02",
+    "scena": "scena_promenada",
+    "start": "19:30",
+    "final": "20:30",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_06_c03",
+    "artist_id": "demo_n_06_03",
+    "scena": "main_stage",
+    "start": "20:15",
+    "final": "21:00",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_06_c04",
+    "artist_id": "demo_n_06_04",
+    "scena": "arena",
+    "start": "20:30",
+    "final": "22:30",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_06_c05",
+    "artist_id": "demo_n_06_05",
+    "scena": "scena_promenada",
+    "start": "21:15",
+    "final": "22:15",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_06_c06",
+    "artist_id": "demo_n_06_06",
+    "scena": "main_stage",
+    "start": "22:00",
+    "final": "23:30",
+    "slot": "headliner"
+   },
+   {
+    "concert_id": "n_06_c07",
+    "artist_id": "demo_n_06_07",
+    "scena": "scena_promenada",
+    "start": "23:15",
+    "final": "00:15",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_06_c08",
+    "artist_id": "demo_n_06_08",
+    "scena": "main_stage",
+    "start": "23:45",
+    "final": "01:00",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_06_c09",
+    "artist_id": "demo_n_06_09",
+    "scena": "arena",
+    "start": "00:30",
+    "final": "01:45",
+    "slot": "support"
+   }
+  ]
+ },
+ {
+  "reconstruit": true,
+  "noapte_id": "n_07",
+  "data": "2026-08-22",
+  "zi_saptamana": "sambata",
+  "sarbatoare": false,
+  "eveniment": "Noaptea n_07 (demo)",
+  "tip_seara": "pop",
+  "deschidere_porti": "18:00",
+  "inchidere": "03:00",
+  "capacitate": 90000,
+  "bilete": {
+   "vanzari": [
+    {
+     "zile_inainte": 30,
+     "vandute": 61639
+    },
+    {
+     "zile_inainte": 14,
+     "vandute": 64159
+    },
+    {
+     "zile_inainte": 7,
+     "vandute": 64463
+    },
+    {
+     "zile_inainte": 1,
+     "vandute": 73032
+    }
+   ]
+  },
+  "evenimente_concurente": [],
+  "concerte": [
+   {
+    "concert_id": "n_07_c01",
+    "artist_id": "demo_n_07_01",
+    "scena": "main_stage",
+    "start": "20:00",
+    "final": "20:45",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_07_c02",
+    "artist_id": "demo_n_07_02",
+    "scena": "arena",
+    "start": "20:30",
+    "final": "21:15",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_07_c03",
+    "artist_id": "demo_n_07_03",
+    "scena": "main_stage",
+    "start": "22:00",
+    "final": "23:30",
+    "slot": "headliner"
+   },
+   {
+    "concert_id": "n_07_c04",
+    "artist_id": "demo_n_07_04",
+    "scena": "arena",
+    "start": "22:00",
+    "final": "23:30",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_07_c05",
+    "artist_id": "demo_n_07_05",
+    "scena": "scena_promenada",
+    "start": "23:45",
+    "final": "01:30",
+    "slot": "support"
+   }
+  ]
+ },
+ {
+  "reconstruit": true,
+  "noapte_id": "n_08",
+  "data": "2026-08-27",
+  "zi_saptamana": "joi",
+  "sarbatoare": false,
+  "eveniment": "Noaptea n_08 (demo)",
+  "tip_seara": "electronic",
+  "deschidere_porti": "18:00",
+  "inchidere": "03:00",
+  "capacitate": 90000,
+  "bilete": {
+   "vanzari": [
+    {
+     "zile_inainte": 30,
+     "vandute": 16470
+    },
+    {
+     "zile_inainte": 14,
+     "vandute": 20078
+    },
+    {
+     "zile_inainte": 7,
+     "vandute": 21487
+    },
+    {
+     "zile_inainte": 1,
+     "vandute": 26234
+    }
+   ]
+  },
+  "evenimente_concurente": [],
+  "concerte": [
+   {
+    "concert_id": "n_08_c01",
+    "artist_id": "demo_n_08_01",
+    "scena": "scena_promenada",
+    "start": "20:00",
+    "final": "21:00",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_08_c02",
+    "artist_id": "demo_n_08_02",
+    "scena": "main_stage",
+    "start": "21:30",
+    "final": "22:30",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_08_c03",
+    "artist_id": "demo_n_08_03",
+    "scena": "arena",
+    "start": "23:00",
+    "final": "00:00",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_08_c04",
+    "artist_id": "demo_n_08_04",
+    "scena": "main_stage",
+    "start": "00:00",
+    "final": "01:30",
+    "slot": "headliner"
+   }
+  ]
+ },
+ {
+  "reconstruit": true,
+  "noapte_id": "n_09",
+  "data": "2026-08-28",
+  "zi_saptamana": "vineri",
+  "sarbatoare": false,
+  "eveniment": "Noaptea n_09 (demo)",
+  "tip_seara": "pop",
+  "deschidere_porti": "18:00",
+  "inchidere": "03:00",
+  "capacitate": 90000,
+  "bilete": {
+   "vanzari": [
+    {
+     "zile_inainte": 30,
+     "vandute": 49068
+    },
+    {
+     "zile_inainte": 14,
+     "vandute": 53631
+    },
+    {
+     "zile_inainte": 7,
+     "vandute": 54988
+    },
+    {
+     "zile_inainte": 1,
+     "vandute": 64359
+    }
+   ]
+  },
+  "evenimente_concurente": [],
+  "concerte": [
+   {
+    "concert_id": "n_09_c01",
+    "artist_id": "demo_n_09_01",
+    "scena": "scena_promenada",
+    "start": "19:00",
+    "final": "20:00",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_09_c02",
+    "artist_id": "demo_n_09_02",
+    "scena": "main_stage",
+    "start": "19:30",
+    "final": "20:30",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_09_c03",
+    "artist_id": "demo_n_09_03",
+    "scena": "arena",
+    "start": "20:15",
+    "final": "21:15",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_09_c04",
+    "artist_id": "demo_n_09_04",
+    "scena": "main_stage",
+    "start": "21:00",
+    "final": "22:00",
+    "slot": "headliner"
+   },
+   {
+    "concert_id": "n_09_c05",
+    "artist_id": "demo_n_09_05",
+    "scena": "main_stage",
+    "start": "22:45",
+    "final": "00:15",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_09_c06",
+    "artist_id": "demo_n_09_06",
+    "scena": "arena",
+    "start": "00:30",
+    "final": "01:30",
+    "slot": "support"
+   }
+  ]
+ },
+ {
+  "reconstruit": true,
+  "noapte_id": "n_10",
+  "data": "2026-08-30",
+  "zi_saptamana": "duminica",
+  "sarbatoare": false,
+  "eveniment": "Noaptea n_10 (demo)",
+  "tip_seara": "pop",
+  "deschidere_porti": "18:00",
+  "inchidere": "03:00",
+  "capacitate": 90000,
+  "bilete": {
+   "vanzari": [
+    {
+     "zile_inainte": 30,
+     "vandute": 10730
+    },
+    {
+     "zile_inainte": 14,
+     "vandute": 14832
+    },
+    {
+     "zile_inainte": 7,
+     "vandute": 17073
+    },
+    {
+     "zile_inainte": 1,
+     "vandute": 21148
+    }
+   ]
+  },
+  "evenimente_concurente": [],
+  "concerte": [
+   {
+    "concert_id": "n_10_c01",
+    "artist_id": "demo_n_10_01",
+    "scena": "scena_promenada",
+    "start": "19:30",
+    "final": "20:30",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_10_c02",
+    "artist_id": "demo_n_10_02",
+    "scena": "main_stage",
+    "start": "20:30",
+    "final": "21:15",
+    "slot": "headliner"
+   },
+   {
+    "concert_id": "n_10_c03",
+    "artist_id": "demo_n_10_03",
+    "scena": "arena",
+    "start": "21:00",
+    "final": "22:00",
+    "slot": "support"
+   },
+   {
+    "concert_id": "n_10_c04",
+    "artist_id": "demo_n_10_04",
+    "scena": "main_stage",
+    "start": "22:30",
+    "final": "23:30",
+    "slot": "support"
+   }
+  ]
+ }
+]

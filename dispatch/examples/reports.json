@@ -1,0 +1,56 @@
+[
+  {
+    "type": "medical",
+    "description": "Persoană leșinată lângă scenă, are nevoie de ajutor medical.",
+    "x": 1840, "y": 960, "severity": 3, "staff_required": 1
+  },
+  {
+    "type": "medical",
+    "description": "Tânăr căzut de pe gard, pare să aibă brațul rupt.",
+    "x": 2210, "y": 1120, "severity": 3, "staff_required": 2
+  },
+  {
+    "type": "medical",
+    "description": "Femeie cu o tăietură la picior, sângerează puternic.",
+    "x": 1310, "y": 1480, "severity": 3, "staff_required": 1
+  },
+  {
+    "type": "medical",
+    "description": "Persoană amețită din cauza căldurii, este conștientă.",
+    "x": 1905, "y": 1010, "severity": 1
+  },
+  {
+    "type": "medical",
+    "description": "Persoană cu stare de rău, preluată de la un coleg care a terminat tura.",
+    "x": 2480, "y": 1600, "severity": 1, "staff_required": 1, "has_concurrency": true
+  },
+  {
+    "type": "incendiu",
+    "description": "Foc mic la un coș de gunoi, în zona de food court.",
+    "x": 3050, "y": 720, "severity": 3, "staff_required": 2,
+    "required_skills": ["stingator"], "required_departments": []
+  },
+  {
+    "type": "aglomeratie",
+    "description": "Îmbulzeală la intrarea în arenă, lumea împinge spre garduri.",
+    "x": 2600, "y": 1500, "severity": 3, "staff_required": 4,
+    "required_skills": ["gestionare_multimi", "comunicare_radio"], "required_departments": ["securitate"]
+  },
+  {
+    "type": "altercatie",
+    "description": "Două persoane se ceartă și se împing la bar.",
+    "x": 940, "y": 610, "severity": 2, "staff_required": 2,
+    "required_skills": ["gestionare_multimi"], "required_departments": ["securitate"]
+  },
+  {
+    "type": "acces_neautorizat",
+    "description": "Persoană fără brățară a intrat în backstage.",
+    "x": 1760, "y": 420, "severity": 2, "staff_required": 1,
+    "required_skills": ["comunicare_radio"], "required_departments": ["securitate"]
+  },
+  {
+    "type": "medical",
+    "description": "Mai multe persoane cu simptome de deshidratare în camping.",
+    "x": 420, "y": 2350, "severity": 2, "staff_required": 30
+  }
+]

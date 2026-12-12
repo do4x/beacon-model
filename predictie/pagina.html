@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Predicție aglomerație</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#14171c;color:#e8eaed;font:15px/1.45 system-ui,sans-serif}
+main{max-width:1180px;margin:auto;padding:20px}h1{font-size:20px;margin:0 0 14px}
+.bar{display:grid;grid-template-columns:minmax(180px,260px) 1fr auto;gap:16px;align-items:center;background:#1e2229;padding:14px 16px;border-radius:10px}
+select,button{background:#2a2f38;color:inherit;border:1px solid #3b424e;border-radius:7px;padding:8px 10px;font:inherit}button{cursor:pointer}
+select{width:100%}input[type=range]{width:100%;accent-color:#7cc4ff}#ora{font-size:24px;font-weight:600;font-variant-numeric:tabular-nums;min-width:70px;text-align:right}
+.sub{display:flex;flex-wrap:wrap;gap:8px 22px;margin:12px 2px;align-items:center;color:#b5bcc7}.sub b{color:#fff}
+.grid{display:grid;grid-template-columns:1fr 270px;gap:16px}canvas{width:100%;background:#1a1e24;border-radius:10px;display:block}
+ol{margin:8px 0 0;padding:0;list-style:none}li{padding:8px 0;border-bottom:1px solid #2a2f38}li small{display:block;color:#9aa3b0}
+.k{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}#err{color:#ff9d8a;min-height:22px;margin:2px}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.bar{grid-template-columns:1fr}#ora{text-align:left}}
+</style></head><body><main><h1>Predicție aglomerație</h1>
+<div class="bar"><select id="noapte" aria-label="Seara"></select><input id="t" type="range" step="10" min="0" aria-label="Ora"><div id="ora"></div></div>
+<div class="sub"><span id="rapid"></span><span>Persoane: <b id="total">–</b></span><span>Sursa: <b id="sursa">–</b></span><span id="leg"></span></div>
+<div id="err" role="status"></div>
+<div class="grid"><canvas id="c" width="1620" height="1290"></canvas><section><b>Cele mai aglomerate camere</b><ol id="top"></ol></section></div></main>
+<script>
+const $=id=>document.getElementById(id),C={lime:'#a3d93b',verde:'#35a35a',galben:'#f2cf3a',portocaliu:'#f08a2c',rosu:'#e23b3b'};
+const S=3,H=1290,ctx=$('c').getContext('2d');let stare,geo,ctl,timer;
+const ms=s=>Date.parse(s+':00Z'),iso=m=>new Date(m).toISOString().slice(0,16);
+const px=([la,lo])=>[(lo-28.616)*80172.67*S,H-(la-43.929)*111320*S];
+const get=async(u,o)=>{const r=await fetch(u,o),j=await r.json();if(!r.ok)throw Error(j.eroare);return j};
+const noapte=()=>stare.nopti[$('noapte').value],cur=()=>Math.min(ms(noapte().deschidere)+$('t').value*6e4,ms(noapte().inchidere));
+function alege(i,min=0){$('noapte').value=i;const n=noapte();$('t').max=Math.ceil((ms(n.inchidere)-ms(n.deschidere))/6e4/10)*10;$('t').value=min;arata()}
+function arata(){$('ora').textContent=iso(cur()).slice(11);clearTimeout(timer);timer=setTimeout(cere,60)}
+async function cere(){ctl?.abort();const c=ctl=new AbortController;try{const h=await get('/heatmap?geometrie=0&ts='+iso(cur()),{signal:c.signal});deseneaza(h);$('err').textContent=h.predictie.avertismente.join('; ')}catch(e){if(e.name!='AbortError')$('err').textContent=e.message}}
+function deseneaza(h){ctx.clearRect(0,0,1620,H);const sc=h.scala_densitate,q=h.celula_m*S;
+ for(const[k,d]of Object.entries(h.densitate_celule_m2)){const[,r,c]=k.match(/r(\d+)c(\d+)/);ctx.globalAlpha=Math.min(1,.15+d*.6);ctx.fillStyle=C[sc.find(x=>x.pana_la_pers_m2===null||d<=x.pana_la_pers_m2).culoare];ctx.fillRect(c*q,H-(+r+1)*q,q,q)}
+ ctx.globalAlpha=1;ctx.strokeStyle='#8c96a455';ctx.fillStyle='#fff';ctx.font='600 22px system-ui';ctx.textAlign='center';
+ for(const s of geo.structuri){const p=s.contur.map(px);ctx.beginPath();p.forEach(v=>ctx.lineTo(...v));ctx.stroke();if(s.tip=='scena'){ctx.fillText(s.nume,p.reduce((a,v)=>a+v[0],0)/p.length,p.reduce((a,v)=>a+v[1],0)/p.length)}}
+ $('total').textContent=h.total_persoane_camere.toLocaleString('ro');$('sursa').textContent={live:'camere live',plan:'program și bilete','live+plan':'camere live + program'}[h.predictie.sursa];
+ $('leg').replaceChildren(...sc.map(x=>{const s=document.createElement('span'),k=document.createElement('i');k.className='k';k.style.background=C[x.culoare];s.append(k,x.pana_la_pers_m2===null?'peste 5':'≤ '+x.pana_la_pers_m2);s.style.marginRight='12px';return s}),'pers/m²');
+ $('top').replaceChildren(...[...h.camere].sort((a,b)=>b.densitate_m2-a.densitate_m2).slice(0,8).map(c=>{const l=document.createElement('li'),k=document.createElement('i'),s=document.createElement('small');k.className='k';k.style.background=C[c.culoare];s.textContent=`${c.persoane} persoane (între ${c.interval_persoane.join(' și ')})`;l.append(k,`${c.camera_id} · ${c.tip_zona} · ${c.densitate_m2.toFixed(1)}/m²`,s);return l}))}
+(async()=>{try{[stare,geo]=await Promise.all([get('/stare'),get('/geometrie')]);if(!stare.nopti.length)throw Error('Nicio seară în următoarele '+stare.max_zile+' zile.');
+ $('noapte').append(...stare.nopti.map((n,i)=>new Option(n.data+' · '+(n.nume||n.noapte_id),i)));$('noapte').onchange=e=>alege(e.target.value);$('t').oninput=arata;
+ if(ms(stare.nopti[0].deschidere)<=ms(stare.acum))for(const m of[0,10,20,30]){const b=document.createElement('button');b.textContent=m?'+'+m+' min':'Acum';b.onclick=()=>alege(0,m);b.style.marginRight='6px';$('rapid').append(b)}
+ alege(0)}catch(e){$('err').textContent=e.message}})()
+</script></body></html>
