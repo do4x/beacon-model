@@ -79,6 +79,26 @@ class Predictor:
             self.cache.clear()
         return ts
 
+    def simuleaza_live(self, pas_min: int = 10) -> int:
+        """DEMO: umple golurile dintre snapshot-urile incarcate cu amestecul vecinilor, din `pas_min` in `pas_min`."""
+        with self.lock:
+            repere = sorted(self.live)
+            for a, b in zip(repere, repere[1:]):
+                if b - a > timedelta(hours=3):
+                    continue  # alta seara
+                A, B, t = self.live[a], self.live[b], a + timedelta(minutes=pas_min)
+                while t < b:
+                    w = (t - a) / (b - a)
+                    mix = lambda x, y: None if x is None or y is None else round(x * (1 - w) + y * w, 3)
+                    celule = A["celule"] * (1 - w) + B["celule"] * w
+                    self.live[t] = {"celule": celule, "camere": np.where(np.isnan(A["camere"]) | np.isnan(B["camere"]), np.nan, self.harta.medie_camere(celule)),
+                                    "incredere": [mix(x, y) for x, y in zip(A["incredere"], B["incredere"])],
+                                    "checkin": None if mix(A["checkin"], B["checkin"]) is None else round(mix(A["checkin"], B["checkin"]))}
+                    t += timedelta(minutes=pas_min)
+            self.versiune += 1
+            self.cache.clear()
+            return len(self.live) - len(repere)
+
     def _live_la(self, ts: datetime, toleranta: float, doar_inainte: bool = False):
         ales = [t for t in self.live if abs((t - ts).total_seconds()) <= toleranta * 60 and not (doar_inainte and t > ts)]
         return min(ales, key=lambda t: abs(t - ts)) if ales else None

@@ -2,10 +2,12 @@
 
     python server.py --acum 2026-08-15T22:30 --live ../heatmaps     # demo
     python server.py --program DIR --artisti DIR --live DIR         # ceasul real
+    python server.py --live ../heatmaps --live-simulat              # demo: camere simulate la fiecare 10 minute
 
 GET  /stare                         acum, noptile disponibile, limita de zile
 GET  /heatmap?ts=2026-08-15T22:40   heatmap la ora exacta (sau ?plus=10); &geometrie=0 fara poligoane
 GET  /geometrie                     structurile hartii, o singura data
+                                    GET accepta &acum=2026-08-15T22:30 (ceasul celui care intreaba)
 POST /live                          un snapshot nou de la camere, formatul snapshot-heatmap.json
 """
 # NU are nevoie de istoricul de antrenare. Ajung fisierele mici:
@@ -49,8 +51,8 @@ def fabrica(predictor: Predictor, acum_fix: datetime | None):
         def do_GET(self):
             u = urlsplit(self.path)
             q = {k: v[0] for k, v in parse_qs(u.query).items()}
-            t = acum()
             try:
+                t = datetime.fromisoformat(q["acum"]).replace(tzinfo=None, second=0, microsecond=0) if "acum" in q else acum()
                 if u.path == "/":
                     self.raspunde(pagina, tip="text/html; charset=utf-8")
                 elif u.path == "/stare":
@@ -90,10 +92,13 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     argumente(ap)
     ap.add_argument("--acum", type=datetime.fromisoformat, help="ingheata ceasul (demo)")
+    ap.add_argument("--live-simulat", action="store_true", help="demo: umple golurile dintre snapshot-urile din --live")
     ap.add_argument("--port", type=int, default=8770)
     a = ap.parse_args()
     try:
         p = Predictor(a.program, a.artisti, a.live, a.modele)
+        if a.live_simulat:
+            print(f"DEMO: {p.simuleaza_live()} snapshot-uri SIMULATE intre cele din --live")
     except DateInvalide as e:
         raise SystemExit(f"Eroare: {e}")
     print(f"http://127.0.0.1:{a.port}", flush=True)

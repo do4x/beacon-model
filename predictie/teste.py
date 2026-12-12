@@ -53,6 +53,17 @@ class TestPredictor(unittest.TestCase):
                 self.assertLessEqual(b["persoane"], b["interval_persoane"][1])
             self.assertEqual(h["total_persoane_camere"], sum(c["persoane"] for c in h["camere"]))
 
+    def test_live_simulat_umple_golurile(self):
+        p = Predictor(DEMO / "program", DEMO / "artisti", RADACINA / "heatmaps")
+        self.assertGreater(p.simuleaza_live(), 40)
+        ore = sorted(p.live)
+        self.assertLessEqual(max(b - a for a, b in zip(ore, ore[1:])), timedelta(minutes=10))
+        h = p.heatmap(ACUM + timedelta(minutes=45), ACUM + timedelta(minutes=45), False)
+        self.assertEqual(h["predictie"]["sursa"], "live")
+        for k, v in self.snap["densitate_celule_m2"].items():  # scenele raman neatinse
+            self.assertAlmostEqual(p.heatmap(ACUM, ACUM, False)["densitate_celule_m2"][k], v, delta=0.011)
+            break
+
     def test_nu_foloseste_viitorul(self):
         viitor = copy.deepcopy(self.snap)
         viitor["ts"] = "2026-08-15T22:35"
